@@ -1,3 +1,16 @@
+# 自動輸入法
+
+自動輸入法是 macOS 上的注音輸入法，注音和英文可以混著打，不用切換中英文，由輸入法自己判斷。
+它以 [小麥注音輸入法](https://github.com/openvanilla/McBopomofo)（MIT 授權）為基礎，加上中英混打的功能。
+這不是小麥注音的官方版本，使用上的問題請不要回報給小麥注音的開發團隊。
+
+- 目前還在開發中，尚未在真的 Mac 上完整試用過。
+- 混打的規則、已知限制和開發方式，見 [Source/Engine/MixedInput/README.md](Source/Engine/MixedInput/README.md)。
+- 它和小麥注音可以同時安裝：名稱、識別碼和使用者資料夾（`~/Library/Application Support/AutoIME`）都是分開的。
+- 它不會自動檢查更新。
+
+以下是小麥注音原本的說明。
+
 # OpenVanilla McBopomofo 小麥注音輸入法
 
 ## 系統需求

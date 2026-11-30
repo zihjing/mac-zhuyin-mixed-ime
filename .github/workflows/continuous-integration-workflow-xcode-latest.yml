@@ -1,6 +1,11 @@
 name: Build
 on:
   push:
+    # The mixed-input branch is built by mixed-input-build.yml. This workflow
+    # ends by posting a commit comment, which the fork's token may not do.
+    branches-ignore:
+      - mixed-input
+      - ci-logs
     paths:
       - '**/*.swift'
       - '**/*.cpp'

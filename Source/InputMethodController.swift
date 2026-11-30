@@ -173,9 +173,7 @@ class McBopomofoInputMethodController: IMKInputController {
         menu.addItem(
             withTitle: NSLocalizedString("McBopomofo Preferences", comment: ""),
             action: #selector(showPreferences(_:)), keyEquivalent: "")
-        menu.addItem(
-            withTitle: NSLocalizedString("Check for Updates…", comment: ""),
-            action: #selector(checkForUpdate(_:)), keyEquivalent: "")
+        // No "Check for Updates…" item: this fork has no update server.
         menu.addItem(
             withTitle: NSLocalizedString("About McBopomofo…", comment: ""),
             action: #selector(showAbout(_:)), keyEquivalent: "")

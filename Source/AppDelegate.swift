@@ -27,6 +27,7 @@ import InputMethodKit
 
 private let kCheckUpdateAutomatically = "CheckUpdateAutomatically"
 private let kNextUpdateCheckDateKey = "NextUpdateCheckDate"
+private let kUpdateCheckEnabledKey = "UpdateCheckEnabled"
 private let kUpdateInfoEndpointKey = "UpdateInfoEndpoint"
 private let kUpdateInfoSiteKey = "UpdateInfoSite"
 private let kNextCheckInterval: TimeInterval = 86400.0
@@ -227,6 +228,16 @@ class AppDelegate: NSObject, NSApplicationDelegate, NonModalAlertWindowControlle
 
     @objc(checkForUpdateForced:)
     func checkForUpdate(forced: Bool) {
+        // This fork has no update server of its own. The endpoint in
+        // Info.plist is McBopomofo's, and its releases must not be offered
+        // as updates to this input method. Update checks stay off unless
+        // Info.plist turns them on.
+        let updateCheckEnabled =
+            Bundle.main.infoDictionary?[kUpdateCheckEnabledKey] as? Bool ?? false
+        if !updateCheckEnabled {
+            return
+        }
+
         if checkTask != nil {
             // busy
             return

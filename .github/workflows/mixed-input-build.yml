@@ -46,13 +46,13 @@ jobs:
           xcodebuild -scheme McBopomofoInstaller -configuration Release -derivedDataPath DerivedData build 2>&1 | tee xcodebuild-installer.log
       - name: Package the installer
         run: |
-          app="$(find DerivedData/Build/Products -maxdepth 2 -name McBopomofoInstaller.app | head -n 1)"
+          app="$(find DerivedData/Build/Products -maxdepth 2 -name AutoIMEInstaller.app | head -n 1)"
           test -n "$app"
-          ditto -c -k --keepParent "$app" McBopomofoInstaller.zip
+          ditto -c -k --keepParent "$app" AutoIMEInstaller.zip
       - uses: actions/upload-artifact@v4
         with:
-          name: McBopomofoInstaller
-          path: McBopomofoInstaller.zip
+          name: AutoIMEInstaller
+          path: AutoIMEInstaller.zip
       - name: Publish log summaries to the ci-logs branch
         if: always()
         env:
