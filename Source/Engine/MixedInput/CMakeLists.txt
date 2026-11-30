@@ -44,14 +44,18 @@ if (CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
     endif ()
 
     add_subdirectory(../Mandarin ${CMAKE_CURRENT_BINARY_DIR}/Mandarin)
+    add_subdirectory(../gramambular2 ${CMAKE_CURRENT_BINARY_DIR}/gramambular2)
 endif ()
 
 add_library(MixedInputLib
         EnglishLexicon.h
         EnglishLexicon.cpp
+        EnglishTextLanguageModel.h
         MixedInputBuffer.h
         MixedInputBuffer.cpp)
-target_include_directories(MixedInputLib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/../Mandarin)
+target_include_directories(MixedInputLib PUBLIC
+        ${CMAKE_CURRENT_SOURCE_DIR}/../Mandarin
+        ${CMAKE_CURRENT_SOURCE_DIR}/../gramambular2)
 target_link_libraries(MixedInputLib MandarinLib)
 
 if (ENABLE_CLANG_TIDY)
@@ -70,11 +74,12 @@ if (ENABLE_TEST)
 
     add_executable(MixedInputTest
             EnglishLexiconTest.cpp
+            EnglishTextLanguageModelTest.cpp
             MixedInputBufferTest.cpp
             MixedInputTestSupport.h)
     target_compile_definitions(MixedInputTest PRIVATE
             MIXED_INPUT_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
-    target_link_libraries(MixedInputTest GTest::gtest_main MixedInputLib)
+    target_link_libraries(MixedInputTest GTest::gtest_main MixedInputLib gramambular2_lib)
     include(GoogleTest)
     gtest_discover_tests(MixedInputTest)
 

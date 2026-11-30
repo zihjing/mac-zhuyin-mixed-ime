@@ -4,9 +4,20 @@
 看使用者按了哪些鍵，判斷那是注音還是英文。
 
 它不碰選字、不碰畫面，也不依賴 macOS，所以可以在 Windows 上開發和測試。
-之後接進小麥注音的按鍵處理流程（`Source/KeyHandler.mm`）時，才會變成真正的輸入法功能。
+小麥注音的按鍵處理流程（`Source/KeyHandler.mm`）會呼叫它，再依照判斷結果組字或輸出英文。
 
-目前狀態：判斷邏輯和測試已完成，**還沒接進輸入法本體**。
+目前狀態：判斷邏輯和測試已完成。接進輸入法本體的程式已經寫好，
+但那部分只能在 macOS 上編譯，要等 GitHub Actions 編譯和測試通過才算數（見最後一節）。
+
+## 接進輸入法之後的行為
+
+- 混打只在「小麥注音」模式、大千／倚天／IBM 鍵盤配置下啟用，可以從輸入法選單的「中英混打」開關。
+- 還沒判定的按鍵顯示在組字區：還可能是注音時顯示注音符號，確定不是注音後顯示原本的英文字母。
+- 判定為英文時，如果組字區是空的，英文直接送出，就像用英文鍵盤打字。
+  如果組字區裡有中文，英文會留在組字區，和中文一起等 Enter 送出，這樣前面的中文還能選字。
+- 組字區裡的英文一個字母佔一格，游標和 Backspace 都是一次一個字母。
+- 還沒判定時按 Enter，按鍵原樣送出。按 Esc 清掉還沒判定的按鍵。
+- 還沒判定時切換視窗或用滑鼠點別處，按鍵原樣送出，不會遺失。
 
 ## 判斷規則
 
@@ -50,7 +61,8 @@
 |---|---|
 | `MixedInputBuffer.h/.cpp` | 判斷邏輯本體 |
 | `EnglishLexicon.h/.cpp` | 英文詞表的讀取和查詢 |
-| `MixedInputBufferTest.cpp`、`EnglishLexiconTest.cpp` | 自動測試 |
+| `EnglishTextLanguageModel.h` | 讓英文字母可以和中文一起放進組字區 |
+| `MixedInputBufferTest.cpp`、`EnglishLexiconTest.cpp`、`EnglishTextLanguageModelTest.cpp` | 自動測試 |
 | `MixedInputTestSupport.h` | 測試和工具共用的輔助函式 |
 | `MixedInputTool.cpp` | 命令列工具，用來試打和分析 |
 | `data/test-cases.txt` | 用真實詞表驗證的案例，可以直接加行 |
@@ -125,13 +137,23 @@ build\MixedInputTool.exe probe data probe.tsv words.txt
 - **只支援每個鍵對應一個注音符號的鍵盤配置。** 大千、倚天、IBM 可以，許氏、倚天 26 鍵、漢語拼音不行。
 - **混打模式下不能單獨打出聲母符號**（例如單打一個「ㄇ」）。
 
+## 在 macOS 上的編譯和測試
+
+這個專案在 Windows 上開發，macOS 的部分由 GitHub Actions 編譯和測試，
+設定在 `.github/workflows/mixed-input-build.yml`。每次推送到 `mixed-input` 分支時它會：
+
+1. 在 macOS 上重跑這個資料夾的測試。
+2. 編譯輸入法並執行全部測試，包含 `McBopomofoTests/KeyHandlerMixedInputTests.swift`，
+   那是模擬按鍵、檢查組字區和送出文字的測試。
+3. 編出安裝程式，放在該次執行頁面的 Artifacts，可以下載到 Mac 上安裝。
+4. 把編譯錯誤和測試結果的摘要推到 `ci-logs` 分支，不用登入 GitHub 也讀得到。
+
 ## 還沒做的事
 
-1. 接進 `KeyHandler.mm`：混打模式開啟時，按鍵先交給 `MixedInputBuffer`，
-   中文音節送進組字區，英文文字直接輸出或放進組字區。
-2. 把 `english-words.txt` 打包進輸入法，並在啟動時載入。
-3. 還沒判定的按鍵在畫面上怎麼顯示。打算照華碩的做法：文字區顯示原本的英文字母，
-   旁邊用提示框顯示對應的注音（`pendingKeys()` 和 `pendingDisplay()` 已經提供這兩種內容）。
+1. 讓 GitHub Actions 的編譯和測試通過，然後在真的 Mac 上試用。
+2. 輸入法的名稱和識別碼還是小麥注音的，裝上去會蓋掉原本的小麥注音。要改成獨立的名稱。
+3. 還沒判定的按鍵在畫面上怎麼顯示。目前是注音和英文字母二選一。
+   華碩的做法是文字區一律顯示英文字母，旁邊用提示框顯示注音，試用後再決定要不要改。
 4. 一個「把剛才的判斷翻過來」的快速鍵，給撞鍵時用。
 5. 使用者自己的英文詞清單。
 6. 輸入法要寫紀錄檔，方便在沒有 Xcode 的 Mac 上測試後回報問題。

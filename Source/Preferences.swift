@@ -50,6 +50,7 @@ private let kAllowMovingCursorWhenChoosingCandidates = "AllowMovingCursorWhenCho
 private let kPhraseReplacementEnabledKey = "PhraseReplacementEnabled"
 private let kChineseConversionStyleKey = "ChineseConversionStyle"
 private let kAssociatedPhrasesEnabledKey = "AssociatedPhrasesEnabled"
+private let kMixedInputEnabledKey = "MixedInputEnabled"
 private let kLetterBehaviorKey = "LetterBehavior"
 private let kSwitchInputSourceUponShiftLetterKeyComboInputSourceIDKey = "SwitchInputSourceUponShiftLetterKeyComboInputSourceID"
 private let kSwitchInputSourceUponShiftLetterKeyComboEnabledKey = "SwitchInputSourceUponShiftLetterKeyComboEnabled"
@@ -217,6 +218,7 @@ struct CandidateListTextSize {
 class Preferences: NSObject {
     static var allKeys: [String] {
         [
+            kMixedInputEnabledKey,
             kLetterBehaviorKey,
             kSwitchInputSourceUponShiftLetterKeyComboInputSourceIDKey,
             kSwitchInputSourceUponShiftLetterKeyComboEnabledKey,
@@ -333,6 +335,16 @@ class Preferences: NSObject {
     @objc static func toggleHalfWidthPunctuationEnabled() -> Bool {
         halfWidthPunctuationEnabled = !halfWidthPunctuationEnabled
         return halfWidthPunctuationEnabled
+    }
+
+    /// Mixed input: Bopomofo and English are typed without switching modes,
+    /// and the input method decides which is which.
+    @UserDefault(key: kMixedInputEnabledKey, defaultValue: true)
+    @objc static var mixedInputEnabled: Bool
+
+    @objc static func toggleMixedInputEnabled() -> Bool {
+        mixedInputEnabled = !mixedInputEnabled
+        return mixedInputEnabled
     }
 
     @UserDefault(key: kEscToCleanInputBufferKey, defaultValue: false)

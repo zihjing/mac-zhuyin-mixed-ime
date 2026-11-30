@@ -97,6 +97,14 @@ class McBopomofoInputMethodController: IMKInputController {
 
         let inputMode = keyHandler.inputMode
 
+        // Mixed input is a Bopomofo mode feature.
+        if inputMode == .bopomofo {
+            let mixedInputItem = menu.addItem(
+                withTitle: NSLocalizedString("Mixed Chinese-English Input", comment: ""),
+                action: #selector(toggleMixedInput(_:)), keyEquivalent: "")
+            mixedInputItem.state = Preferences.mixedInputEnabled.state
+        }
+
         // Only Bopomofo mode supports Bopomofo Font Annotation. If support is
         // on, ensure that the user has a way to disable it. Otherwise, only
         // show the item when it is set to show in the input menu.
@@ -326,6 +334,19 @@ class McBopomofoInputMethodController: IMKInputController {
 
     @objc func toggleAssociatedPhrasesEnabled(_ sender: Any?) {
         _ = Preferences.toggleAssociatedPhrasesEnabled()
+    }
+
+    @objc func toggleMixedInput(_ sender: Any?) {
+        let enabled = Preferences.toggleMixedInputEnabled()
+        NotifierController.notify(
+            message: enabled
+                ? NSLocalizedString("Mixed Chinese-English Input On", comment: "")
+                : NSLocalizedString("Mixed Chinese-English Input Off", comment: ""))
+        keyHandler.clear()
+        keyHandler.syncWithPreferences()
+        if let currentClient = currentClient {
+            self.handle(state: InputState.Empty(), client: currentClient)
+        }
     }
 
     @objc func toggleBopomofoFontAnnotationSupport(_ sender: Any?) {

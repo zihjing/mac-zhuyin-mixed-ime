@@ -21,6 +21,7 @@
 // FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 // OTHER DEALINGS IN THE SOFTWARE.
 
+#import "Engine/MixedInput/EnglishLexicon.h"
 #import "LanguageModelManager.h"
 #import "McBopomofoLM.h"
 #import "UserOverrideModel.h"
@@ -33,6 +34,8 @@ NS_ASSUME_NONNULL_BEGIN
 @property (class, readonly, nonatomic) McBopomofo::McBopomofoLM *languageModelPlainBopomofo;
 @property (class, readonly, nonatomic) McBopomofo::UserOverrideModel *userOverrideModel;
 @property (class, readonly, nonatomic) McBopomofo::VariantAnnotator *variantAnnotator;
+/// The English word list used by mixed input. Empty if the list could not be loaded.
+@property (class, readonly, nonatomic) McBopomofo::EnglishLexicon *englishLexicon;
 @end
 
 NS_ASSUME_NONNULL_END

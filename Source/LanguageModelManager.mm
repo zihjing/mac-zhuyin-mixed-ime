@@ -37,6 +37,8 @@ static McBopomofo::McBopomofoLM gLanguageModelMcBopomofo;
 static McBopomofo::McBopomofoLM gLanguageModelPlainBopomofo;
 static McBopomofo::UserOverrideModel gUserOverrideModel(kUserOverrideModelCapacity, kObservedOverrideHalflife);
 static McBopomofo::VariantAnnotator gVariantAnnotator;
+static McBopomofo::EnglishLexicon gEnglishLexicon;
+static BOOL gEnglishLexiconLoadAttempted = NO;
 
 static NSString *const kUserDataTemplateName = @"template-data";
 static NSString *const kUserDataPlainBopomofoTemplateName = @"template-data-plain-bpmf";
@@ -83,8 +85,29 @@ static void LTLoadVariantAnnotatorData()
     }
 }
 
+// The English word list that mixed input uses to tell English from Bopomofo.
+// Without it mixed input stays off, so a missing file is not fatal.
+static void LTLoadEnglishLexicon()
+{
+    if (gEnglishLexiconLoadAttempted) {
+        return;
+    }
+    gEnglishLexiconLoadAttempted = YES;
+
+    Class cls = NSClassFromString(@"McBopomofoInputMethodController");
+    NSString *dataPath = [[NSBundle bundleForClass:cls] pathForResource:@"english-words" ofType:@"txt"];
+    if (dataPath == nil) {
+        NSLog(@"Error: No English word list found in bundle; mixed input is unavailable");
+        return;
+    }
+    if (!gEnglishLexicon.load(dataPath.UTF8String)) {
+        NSLog(@"Error: Cannot read the English word list at %@", dataPath);
+    }
+}
+
 + (void)loadDataModels
 {
+    LTLoadEnglishLexicon();
     if (!gLanguageModelMcBopomofo.isDataModelLoaded()) {
         LTLoadLanguageModelFile(@"data", gLanguageModelMcBopomofo);
     }
@@ -106,6 +129,7 @@ static void LTLoadVariantAnnotatorData()
 + (void)loadDataModel:(InputMode)mode
 {
     if ([mode isEqualToString:InputModeBopomofo]) {
+        LTLoadEnglishLexicon();
         if (!gLanguageModelMcBopomofo.isDataModelLoaded()) {
             LTLoadLanguageModelFile(@"data", gLanguageModelMcBopomofo);
         }
@@ -468,6 +492,13 @@ static void LTLoadVariantAnnotatorData()
 + (McBopomofo::VariantAnnotator *)variantAnnotator
 {
     return &gVariantAnnotator;
+}
+
++ (McBopomofo::EnglishLexicon *)englishLexicon
+{
+    // The key handler may ask for the list before any data model is loaded.
+    LTLoadEnglishLexicon();
+    return &gEnglishLexicon;
 }
 
 + (BOOL)phraseReplacementEnabled

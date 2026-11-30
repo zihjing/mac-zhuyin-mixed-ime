@@ -81,6 +81,12 @@
 
 "Half-Width Punctuation Off" = "已經切回到全形標點模式";
 
+"Mixed Chinese-English Input" = "中英混打";
+
+"Mixed Chinese-English Input On" = "已經開啟中英混打";
+
+"Mixed Chinese-English Input Off" = "已經關閉中英混打";
+
 "Associated Phrases" = "聯想詞";
 
 "Certain Unicode symbols or characters not supported as user phrases." = "您輸入了特殊符號，我們還無法支援在這種狀況下手動加詞。";

@@ -81,6 +81,12 @@
 
 "Half-Width Punctuation Off" = "Half-Width Punctuation Off";
 
+"Mixed Chinese-English Input" = "Mixed Chinese-English Input";
+
+"Mixed Chinese-English Input On" = "Mixed Chinese-English Input On";
+
+"Mixed Chinese-English Input Off" = "Mixed Chinese-English Input Off";
+
 "Associated Phrases" = "Associated Phrases";
 
 "Certain Unicode symbols or characters not supported as user phrases." = "Certain Unicode symbols or characters not supported as user phrases.";

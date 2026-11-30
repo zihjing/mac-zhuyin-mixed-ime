@@ -22,6 +22,9 @@
 // OTHER DEALINGS IN THE SOFTWARE.
 
 #import "KeyHandler.h"
+#import "Engine/MixedInput/EnglishLexicon.h"
+#import "Engine/MixedInput/EnglishTextLanguageModel.h"
+#import "Engine/MixedInput/MixedInputBuffer.h"
 #import "LanguageModelManager+Privates.h"
 #import "Mandarin.h"
 #import "McBopomofo-Swift.h"
@@ -31,6 +34,7 @@
 #import "reading_grid.h"
 
 #import <algorithm>
+#import <memory>
 #import <optional>
 #import <sstream>
 #import <string>
@@ -64,6 +68,13 @@ InputMode InputModePlainBopomofo = @"org.openvanilla.inputmethod.McBopomofo.Plai
     Formosa::Gramambular2::ReadingGrid::WalkResult _latestWalk;
 
     NSString *_inputMode;
+
+    // Mixed input: typing Bopomofo and English without switching modes. The
+    // buffer only exists while the feature is usable (see
+    // _syncMixedInputBuffer), and when it does, it takes the place of
+    // _bpmfReadingBuffer, which then stays empty.
+    std::unique_ptr<McBopomofo::MixedInputBuffer> _mixedInputBuffer;
+    const Formosa::Mandarin::BopomofoKeyboardLayout *_mixedInputLayout;
 }
 
 @synthesize delegate = _delegate;
@@ -100,14 +111,18 @@ InputMode InputModePlainBopomofo = @"org.openvanilla.inputmethod.McBopomofo.Plai
 
         if (_grid != nullptr) {
             delete _grid;
-            // This returns a shared_ptr that in turn points to an unmanaged object.
-            std::shared_ptr<Formosa::Gramambular2::LanguageModel> lm(_emptySharedPtr, _languageModel);
+            // The wrapper lets English text sit in the grid; it does not own
+            // the language model.
+            std::shared_ptr<Formosa::Gramambular2::LanguageModel> lm = std::make_shared<McBopomofo::EnglishTextLanguageModel>(_languageModel);
             _grid = new Formosa::Gramambular2::ReadingGrid(lm);
             _grid->setReadingSeparator("-");
         }
 
         if (!_bpmfReadingBuffer->isEmpty()) {
             _bpmfReadingBuffer->clear();
+        }
+        if (_mixedInputBuffer != nullptr) {
+            _mixedInputBuffer->clear();
         }
     }
 }
@@ -129,12 +144,14 @@ InputMode InputModePlainBopomofo = @"org.openvanilla.inputmethod.McBopomofo.Plai
         _languageModel->setPhraseReplacementEnabled(Preferences.phraseReplacementEnabled);
         _userOverrideModel = [LanguageModelManager userOverrideModel];
 
-        // This returns a shared_ptr that in turn points to an unmanaged object.
-        std::shared_ptr<Formosa::Gramambular2::LanguageModel> lm(_emptySharedPtr, _languageModel);
+        // The wrapper lets English text sit in the grid; it does not own the
+        // language model.
+        std::shared_ptr<Formosa::Gramambular2::LanguageModel> lm = std::make_shared<McBopomofo::EnglishTextLanguageModel>(_languageModel);
         _grid = new Formosa::Gramambular2::ReadingGrid(lm);
         _grid->setReadingSeparator("-");
 
         _inputMode = InputModeBopomofo;
+        _mixedInputLayout = nullptr;
     }
     return self;
 }
@@ -166,7 +183,225 @@ InputMode InputModePlainBopomofo = @"org.openvanilla.inputmethod.McBopomofo.Plai
         Preferences.keyboardLayout = KeyboardLayoutStandard;
     }
     _languageModel->setExternalConverterEnabled(Preferences.chineseConversionStyle == ChineseConversionStyleModel);
+    [self _syncMixedInputBuffer];
 }
+
+#pragma mark - Mixed Input
+
+// Creates or removes the mixed input buffer to match the preferences. Mixed
+// input needs the preference to be on, the English word list to be loaded,
+// and a keyboard layout in which every key is one Bopomofo component.
+- (void)_syncMixedInputBuffer
+{
+    const Formosa::Mandarin::BopomofoKeyboardLayout *layout = _bpmfReadingBuffer->keyboardLayout();
+    // The word list is only loaded once somebody asks for it, so ask last.
+    McBopomofo::EnglishLexicon *lexicon = nullptr;
+    BOOL usable = Preferences.mixedInputEnabled && McBopomofo::MixedInputBuffer::SupportsLayout(layout);
+    if (usable) {
+        lexicon = LanguageModelManager.englishLexicon;
+        usable = lexicon != nullptr && lexicon->size() > 0;
+    }
+
+    if (!usable) {
+        _mixedInputBuffer.reset();
+        _mixedInputLayout = nullptr;
+        return;
+    }
+
+    if (_mixedInputBuffer != nullptr && _mixedInputLayout == layout) {
+        return;
+    }
+
+    // The buffer never outlives self, so the callbacks do not retain it.
+    __unsafe_unretained KeyHandler *unretainedSelf = self;
+    McBopomofo::MixedInputBuffer::ReadingValidator readingValidator = [unretainedSelf](const std::string& reading) {
+        return unretainedSelf->_languageModel->hasUnigrams(reading);
+    };
+    McBopomofo::MixedInputBuffer::EnglishWordTier englishWordTier = [lexicon](const std::string& word) {
+        return lexicon->tier(word);
+    };
+    _mixedInputBuffer = std::make_unique<McBopomofo::MixedInputBuffer>(layout, readingValidator, englishWordTier);
+    _mixedInputLayout = layout;
+}
+
+- (BOOL)_isMixedInputActive
+{
+    return _mixedInputBuffer != nullptr && _inputMode == InputModeBopomofo;
+}
+
+// Puts English text into the grid at the cursor, one character per reading.
+- (void)_insertEnglishText:(std::string)text
+{
+    for (char c : text) {
+        std::string reading = McBopomofo::EnglishTextLanguageModel::ReadingForCharacter(c);
+        if (!reading.empty()) {
+            _grid->insertReading(reading);
+        }
+    }
+    [self _walk];
+}
+
+// Acts on what the mixed input buffer has decided. English goes straight to
+// the client if nothing is being composed, so that typing plain English feels
+// like typing with an English keyboard. Otherwise it joins the Chinese in the
+// composing buffer, so that the Chinese before it stays editable.
+- (void)_applyMixedInputSegments:(std::vector<McBopomofo::MixedInputBuffer::Segment>)segments
+                 useVerticalMode:(BOOL)useVerticalMode
+                   stateCallback:(void (^)(InputState *))stateCallback
+                   errorCallback:(void (^)(void))errorCallback
+{
+    std::string directText;
+    BOOL lastSegmentIsReading = NO;
+
+    for (const auto& segment : segments) {
+        if (segment.type == McBopomofo::MixedInputBuffer::SegmentType::kEnglish) {
+            lastSegmentIsReading = NO;
+            if (_grid->length() == 0) {
+                directText += segment.text;
+            } else {
+                [self _insertEnglishText:segment.text];
+            }
+            continue;
+        }
+
+        // The buffer only releases readings that the language model has, so
+        // a failure here is not expected.
+        if (!_grid->insertReading(segment.text)) {
+            errorCallback();
+            continue;
+        }
+        [self _walk];
+
+        McBopomofo::UserOverrideModel::Suggestion suggestion = _userOverrideModel->suggest(_latestWalk, self.actualCandidateCursorIndex, [NSDate date].timeIntervalSince1970);
+        if (!suggestion.empty()) {
+            Formosa::Gramambular2::ReadingGrid::Node::OverrideType type = suggestion.forceHighScoreOverride ? Formosa::Gramambular2::ReadingGrid::Node::OverrideType::kOverrideValueWithHighScore : Formosa::Gramambular2::ReadingGrid::Node::OverrideType::kOverrideValueWithScoreFromTopUnigram;
+            _grid->overrideCandidate(self.actualCandidateCursorIndex, suggestion.candidate, type);
+            [self _walk];
+        }
+        lastSegmentIsReading = YES;
+    }
+
+    if (!directText.empty()) {
+        InputStateCommitting *committing = [[InputStateCommitting alloc] initWithPoppedText:@(directText.c_str())];
+        stateCallback(committing);
+    }
+
+    if (_grid->length() == 0 && _mixedInputBuffer->isEmpty()) {
+        if (!directText.empty()) {
+            stateCallback([[InputStateEmpty alloc] init]);
+        } else {
+            stateCallback([[InputStateEmptyIgnoringPreviousState alloc] init]);
+        }
+        return;
+    }
+
+    InputStateInputting *inputting = (InputStateInputting *)[self buildInputtingState];
+    stateCallback(inputting);
+
+    if (lastSegmentIsReading && Preferences.associatedPhrasesEnabled) {
+        [self handleAssociatedPhraseWithState:inputting useVerticalMode:useVerticalMode stateCallback:stateCallback errorCallback:errorCallback autoTriggered:YES maxCandidateCount:2];
+    }
+}
+
+// Returns YES if the key has been taken care of. Only called when mixed input
+// is active and the state is one in which text is typed.
+- (BOOL)_handleMixedInput:(KeyHandlerInput *)input
+                    state:(InputState *)state
+            stateCallback:(void (^)(InputState *))stateCallback
+            errorCallback:(void (^)(void))errorCallback
+{
+    UniChar charCode = input.charCode;
+    BOOL hasPendingKeys = !_mixedInputBuffer->isEmpty();
+    BOOL hasModifier = input.isControlHold || input.isCommandHold || input.isOptionHold;
+    BOOL isPrintable = charCode >= 0x20 && charCode <= 0x7e && !hasModifier && !input.isReservedKey && !input.isNumericPad;
+
+    if (!hasPendingKeys) {
+        // A space with nothing pending chooses candidates or outputs a space,
+        // as usual.
+        if (!isPrintable || charCode == 0x20) {
+            return NO;
+        }
+
+        // Only letters, digits and Bopomofo keys start something that needs
+        // judging. Other punctuation keeps its usual meaning.
+        char key = (char)charCode;
+        BOOL isUppercase = key >= 'A' && key <= 'Z';
+        BOOL isLowercase = key >= 'a' && key <= 'z';
+        BOOL isDigit = key >= '0' && key <= '9';
+        if (isUppercase && Preferences.switchInputSourceUponShiftLetterKeyComboEnabled) {
+            return NO;
+        }
+        if (!isUppercase && !isLowercase && !isDigit && !_bpmfReadingBuffer->isValidKey(key)) {
+            return NO;
+        }
+    }
+
+    if (isPrintable) {
+        McBopomofo::MixedInputBuffer::Result result = _mixedInputBuffer->handleKey((char)charCode);
+        if (!result.handled) {
+            return NO;
+        }
+        [self _applyMixedInputSegments:result.segments useVerticalMode:input.useVerticalMode stateCallback:stateCallback errorCallback:errorCallback];
+        return YES;
+    }
+
+    // From here on there are pending keys, and the key is not a text key.
+
+    // Backspace
+    if (charCode == 8) {
+        _mixedInputBuffer->backspace();
+        if (_mixedInputBuffer->isEmpty() && _grid->length() == 0) {
+            stateCallback([[InputStateEmptyIgnoringPreviousState alloc] init]);
+        } else {
+            stateCallback([self buildInputtingState]);
+        }
+        return YES;
+    }
+
+    // Esc drops the pending keys, or everything if the user prefers that.
+    if (charCode == 27) {
+        if (Preferences.escToCleanInputBuffer) {
+            [self clear];
+        } else {
+            _mixedInputBuffer->clear();
+        }
+        if (_grid->length() == 0) {
+            stateCallback([[InputStateEmptyIgnoringPreviousState alloc] init]);
+        } else {
+            stateCallback([self buildInputtingState]);
+        }
+        return YES;
+    }
+
+    // Enter takes the pending keys exactly as they were typed.
+    if ((charCode == 13 || input.isEnter) && !hasModifier) {
+        McBopomofo::MixedInputBuffer::Result result = _mixedInputBuffer->finish();
+        std::string text;
+        for (const auto& segment : result.segments) {
+            text += segment.text;
+        }
+
+        if (_grid->length() == 0) {
+            [self clear];
+            InputStateCommitting *committing = [[InputStateCommitting alloc] initWithPoppedText:@(text.c_str())];
+            stateCallback(committing);
+            stateCallback([[InputStateEmpty alloc] init]);
+            return YES;
+        }
+
+        [self _insertEnglishText:text];
+        InputStateInputting *inputting = (InputStateInputting *)[self buildInputtingState];
+        return [self _handleEnterWithState:inputting stateCallback:stateCallback errorCallback:errorCallback];
+    }
+
+    // Cursor keys, Tab and the like have to wait until the pending keys are
+    // resolved, the same as with an unfinished Bopomofo reading.
+    errorCallback();
+    stateCallback(state);
+    return YES;
+}
+
+#pragma mark -
 
 - (void)fixNodeWithReading:(NSString *)reading value:(NSString *)value originalCursorIndex:(size_t)originalCursorIndex useMoveCursorAfterSelectionSetting:(BOOL)flag
 {
@@ -298,19 +533,33 @@ InputMode InputModePlainBopomofo = @"org.openvanilla.inputmethod.McBopomofo.Plai
 - (void)clear
 {
     _bpmfReadingBuffer->clear();
+    if (_mixedInputBuffer != nullptr) {
+        _mixedInputBuffer->clear();
+    }
     _grid->clear();
     _latestWalk = Formosa::Gramambular2::ReadingGrid::WalkResult {};
 }
 
 - (void)handleForceCommitWithStateCallback:(void (^)(InputState *))stateCallback
 {
-    if (_bpmfReadingBuffer->isEmpty() && _grid->length() == 0) {
-        // No-op if both are empty.
+    // In mixed input, keys that have not been judged yet are committed the
+    // way they were typed, so that nothing the user typed gets lost.
+    std::string pendingMixedInputKeys;
+    if (_mixedInputBuffer != nullptr && !_mixedInputBuffer->isEmpty()) {
+        pendingMixedInputKeys = _mixedInputBuffer->pendingKeys();
+        _mixedInputBuffer->clear();
+    }
+
+    if (_bpmfReadingBuffer->isEmpty() && _grid->length() == 0 && pendingMixedInputKeys.empty()) {
+        // No-op if all are empty.
         return;
     }
 
     // Upon force-commit, clear the BPMF reading, then "steal" the composing buffer text from the built inputting state.
     _bpmfReadingBuffer->clear();
+    if (!pendingMixedInputKeys.empty()) {
+        [self _insertEnglishText:pendingMixedInputKeys];
+    }
     InputStateInputting *inputting = (InputStateInputting *)[self buildInputtingState];
     [self clear];
 
@@ -461,8 +710,17 @@ InputMode InputModePlainBopomofo = @"org.openvanilla.inputmethod.McBopomofo.Plai
         stateCallback(state);
     }
 
+    // MARK: Handle Mixed Input
+    //
+    // When mixed input is active, its buffer decides what is Bopomofo and
+    // what is English, and the Bopomofo reading buffer is not used.
+    BOOL mixedInputActive = [self _isMixedInputActive];
+    if (mixedInputActive && [self _handleMixedInput:input state:state stateCallback:stateCallback errorCallback:errorCallback]) {
+        return YES;
+    }
+
     BOOL keyConsumedByReading = NO;
-    BOOL skipBpmfHandling = input.isReservedKey || input.isControlHold;
+    BOOL skipBpmfHandling = input.isReservedKey || input.isControlHold || mixedInputActive;
 
     // MARK: Handle BPMF Keys
 
@@ -2482,8 +2740,13 @@ InputMode InputModePlainBopomofo = @"org.openvanilla.inputmethod.McBopomofo.Plai
     std::string headStr = composed.substr(0, composedCursor);
     std::string tailStr = composed.substr(composedCursor, composed.length() - composedCursor);
 
+    // In mixed input the keys that are waiting to be judged take the place of
+    // the Bopomofo reading: they show as Bopomofo while they can still become
+    // a syllable, and as the letters that were typed once they cannot.
+    std::string readingStr = (_mixedInputBuffer != nullptr && !_mixedInputBuffer->isEmpty()) ? _mixedInputBuffer->pendingDisplay() : _bpmfReadingBuffer->composedString();
+
     NSString *head = @(headStr.c_str());
-    NSString *reading = @(_bpmfReadingBuffer->composedString().c_str());
+    NSString *reading = @(readingStr.c_str());
     NSString *tail = @(tailStr.c_str());
     NSString *composedText = [head stringByAppendingString:[reading stringByAppendingString:tail]];
     NSInteger cursorIndex = head.length + reading.length;
