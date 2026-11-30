@@ -336,8 +336,8 @@ bool MixedInputBuffer::resolve(const std::string& text, bool isFinal,
         continue;
       }
 
-      auto reading = validReading(suffix);
-      if (!reading.has_value()) {
+      auto suffixReading = validReading(suffix);
+      if (!suffixReading.has_value()) {
         continue;
       }
 
@@ -349,7 +349,7 @@ bool MixedInputBuffer::resolve(const std::string& text, bool isFinal,
                            prefixLength >= options_.minEnglishPrefixLength;
       if (prefixIsKnown) {
         segments->push_back({SegmentType::kEnglish, text.substr(0, i)});
-        segments->push_back({SegmentType::kReading, *reading});
+        segments->push_back({SegmentType::kReading, *suffixReading});
         lastLanguage_ = Language::kChinese;
         return true;
       }
@@ -360,7 +360,7 @@ bool MixedInputBuffer::resolve(const std::string& text, bool isFinal,
       if (hasToneKey && options_.splitUnknownPrefixBeforeToneKey &&
           fallbackSplit == 0) {
         fallbackSplit = i;
-        fallbackReading = *reading;
+        fallbackReading = *suffixReading;
       }
     }
 
