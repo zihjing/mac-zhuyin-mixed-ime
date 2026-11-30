@@ -49,6 +49,25 @@ jobs:
           app="$(find DerivedData/Build/Products -maxdepth 2 -name AutoIMEInstaller.app | head -n 1)"
           test -n "$app"
           ditto -c -k --keepParent "$app" AutoIMEInstaller.zip
+      - name: Check what is inside the installer
+        run: |
+          set -o pipefail
+          app="$(find DerivedData/Build/Products -maxdepth 2 -name AutoIMEInstaller.app | head -n 1)"
+          ime="$app/Contents/Resources/AutoIME.app"
+          {
+            echo "installer: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Contents/Info.plist")"
+            test -d "$ime"
+            plutil -lint "$ime/Contents/Info.plist"
+            for key in CFBundleIdentifier CFBundleName CFBundleExecutable TISInputSourceID InputMethodConnectionName CFBundleShortVersionString; do
+              echo "$key: $(/usr/libexec/PlistBuddy -c "Print :$key" "$ime/Contents/Info.plist")"
+            done
+            echo "input modes:"
+            /usr/libexec/PlistBuddy -c 'Print :ComponentInputModeDict:tsVisibleInputModeOrderedArrayKey' "$ime/Contents/Info.plist"
+            echo "word list: $(wc -l < "$ime/Contents/Resources/english-words.txt") lines"
+            echo "architectures: $(lipo -archs "$ime/Contents/MacOS/AutoIME")"
+            codesign -dv "$ime" 2>&1 | grep -E "Identifier|Signature|TeamIdentifier" || true
+            echo "zip: $(stat -f %z AutoIMEInstaller.zip) bytes"
+          } 2>&1 | tee package.log
       - uses: actions/upload-artifact@v4
         with:
           name: AutoIMEInstaller
@@ -66,7 +85,7 @@ jobs:
             echo "status: $JOB_STATUS"
             date -u "+finished: %Y-%m-%dT%H:%M:%SZ"
           } > ci-out/run.txt
-          for log in engine-test.log xcodebuild-test.log xcodebuild-installer.log; do
+          for log in engine-test.log xcodebuild-test.log xcodebuild-installer.log package.log; do
             if [ -f "$log" ]; then
               name="${log%.log}"
               grep -n -E "error:|MixedInput.*warning:|warning:.*MixedInput|Test Case .*(passed|failed)|Test Suite .*(passed|failed)|Executed [0-9]+ tests|XCTAssert|\*\* (TEST|BUILD) |tests passed|tests failed|\*\*\*Failed|FAILED" "$log" > "ci-out/$name.summary.txt" || true
