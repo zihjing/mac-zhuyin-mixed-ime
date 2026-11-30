@@ -1,0 +1,133 @@
+# 中英混打判斷的測試案例。每一行是「按鍵 => 預期結果」。
+# 這個檔案由 MixedInputBufferTest 讀取，使用真正的音節表和英文詞表。
+# 要新增案例時直接加一行，再跑一次測試即可。
+#
+# 按鍵的寫法（大千鍵盤配置）：
+#   每個字元代表一個按鍵，大小寫照實際輸入
+#   _        空白鍵
+#   <bs>     Backspace
+#   <enter>  Enter（結束組字）
+#
+# 預期結果的寫法：
+#   [ㄋㄧˇ]   判定為中文的音節
+#   {hello }  判定為英文的文字，大括號是為了看得出空白
+#   | xxx     還沒判定、留在緩衝區的按鍵，以及它顯示的樣子
+
+# --- 純中文 ---
+su3cl3 => [ㄋㄧˇ][ㄏㄠˇ]
+ji3g4vm,6g/_ => [ㄨㄛˇ][ㄕˋ][ㄒㄩㄝˊ][ㄕㄥ]
+2k7 => [ㄉㄜ˙]
+u_ => [ㄧ]
+5_ => [ㄓ]
+su3_ => [ㄋㄧˇ]{ }
+
+# --- 純英文 ---
+hello_ => {hello }
+hello_world_ => {hello }{world }
+this_is_a_test_ => {this }{is }{a }{test }
+iPhone_ => {iPhone }
+OK_ => {OK }
+ok_ => {ok }
+I_ => {I }
+don't_ => {don't }
+e.g._ => {e.g. }
+www.google.com_ => {www.google.com }
+hello<enter> => {hello}
+
+# --- 中英混打 ---
+su3cl3hello_ => [ㄋㄧˇ][ㄏㄠˇ]{hello }
+hello_su3 => {hello }[ㄋㄧˇ]
+ji3y94use_line_ => [ㄨㄛˇ][ㄗㄞˋ]{use }{line }
+
+# --- 英文後面直接接中文（不按空白）---
+hellosu3 => {hello}[ㄋㄧˇ]
+iPhonesu3 => {iPhone}[ㄋㄧˇ]
+hello!su3 => {hello!}[ㄋㄧˇ]
+line2k7 => {line}[ㄉㄜ˙]
+intel2k7 => {intel}[ㄉㄜ˙]
+pdf2;3 => {pdf}[ㄉㄤˇ]
+app2u4 => {app}[ㄉㄧˋ]
+appx84 => {app}[ㄌㄚˋ]
+appd9_ => {app}[ㄎㄞ]
+# 一聲的字只有一個按鍵也可以
+appu_ => {app}[ㄧ]
+appj_ => {app}[ㄨ]
+teamu_ => {team}[ㄧ]
+testg_ => {test}[ㄕ]
+linet_ => {line}[ㄔ]
+
+# --- 詞表外的英文後面接中文：按聲調數字鍵時會切，按空白時不切 ---
+zzzzsu3 => {zzzz}[ㄋㄧˇ]
+abc2k7 => {abc}[ㄉㄜ˙]
+zzzzd9_ => {zzzzd9 }
+
+# --- 英文字不能因為按鍵重疊就被當成注音 ---
+# wall 的按鍵如果不管順序會被合併成「ㄇㄠ」
+wall_ => {wall }
+to_do_ => {to }{do }
+# 整段是詞表裡的英文詞就保留，即使字尾湊得出音節
+setup_ => {setup }
+warmup_ => {warmup }
+soup_ => {soup }
+backup_ => {backup }
+cup_ => {cup }
+handy_ => {handy }
+# 單獨的聲母不是中文：a 不是「ㄇ」，複數的 s 也不是「ㄋ」
+a_ => {a }
+iphones_ => {iphones }
+
+# --- 數字的保護 ---
+# 英文詞加數字保持完整
+gpt4 => | gpt4
+gpt4_ => {gpt4 }
+win7_ => {win7 }
+part3_ => {part3 }
+windows8_ => {windows8 }
+python3_ => {python3 }
+apps84 => | apps84
+# 英文後面全是數字鍵的音節不轉
+top10_ => {top10 }
+ios18_ => {ios18 }
+app28_ => {app28 }
+hello0_ => {hello0 }
+app284 => | app284
+top104 => | top104
+hello94 => | hello94
+sha256_ => {sha256 }
+2024_ => {2024 }
+1_ => {1 }
+37_ => {37 }
+
+# --- 同時是注音也是英文的按鍵：跟著前一個詞的語言走 ---
+up_ => [ㄧㄣ]
+su3up_ => [ㄋㄧˇ][ㄧㄣ]
+check_up_ => {check }{up }
+i_ => [ㄛ]
+mp3 => [ㄩㄣˇ]
+play_mp3_ => {play }{mp3 }
+# 在詞表裡標成「永遠是英文」的詞
+no_ => {no }
+x86_ => {x86 }
+
+# --- 還沒判定時的顯示：可能是注音就顯示注音，否則顯示原本的按鍵 ---
+s => | ㄋ
+su => | ㄋㄧ
+h => | ㄘ
+he => | he
+3 => | 3
+
+# --- Backspace 和 Enter ---
+suu<bs>3 => [ㄋㄧˇ]
+# Enter 是把按鍵原樣送出，不當成一聲
+vu_ => [ㄒㄧ]
+vu<enter> => {vu}
+s<enter> => {s}
+appd9<enter> => {appd9}
+
+# --- 已知的限制（目前的行為，之後可能調整）---
+# 數字鍵本身就是注音鍵，所以某些純數字會變成中文。這和一般注音輸入法相同。
+104 => [ㄅㄢˋ]
+# 詞表裡沒有的英文字，如果是「詞表裡的詞」加上湊得出一聲音節的字尾，會被切開
+catup_ => {cat}[ㄧㄣ]
+# 不照順序打的注音不接受
+us3 => | us3

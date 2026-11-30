@@ -1,0 +1,61 @@
+same	cup_	cup 	{cup }
+same	group_	group 	{group }
+DIFF	soup_	so音	{soup }
+same	back_	back 	{back }
+same	feel_	feel 	{feel }
+same	hotel_	hotel 	{hotel }
+same	soul_	soul 	{soul }
+DIFF	pickup_	pick音	{pickup }
+DIFF	backup_	back音	{backup }
+same	hi_	hi 	{hi }
+same	go_	go 	{go }
+same	in_	in 	{in }
+same	it_	it 	{it }
+same	an_	an 	{an }
+same	on_	on 	{on }
+same	me_	me 	{me }
+same	we_	we 	{we }
+same	my_	my 	{my }
+same	at_	at 	{at }
+same	as_	as 	{as }
+DIFF	pu_	音	{pu }
+DIFF	kkpu_	kk音	{kkpu }
+same	appu_	app一	{app}[ㄧ]
+same	gp_	身	[ㄕㄣ]
+DIFF	gpt_	g琛	{gpt }
+DIFF	gpt4	g趁	{gpt4}
+DIFF	gpt3_	g踸 	{gpt3 }
+DIFF	set_up_	set 音	{set }{up }
+same	setup	setup	{setup}
+same	284	大	[ㄉㄚˋ]
+same	zzz284	zzz284	{zzz284}
+same	app284	app284	{app284}
+same	ok284	ok284	{ok284}
+same	line284	line284	{line284}
+same	app183	app183	{app183}
+same	top104	top104	{top104}
+DIFF	app28_	app搭	{app28 }
+same	hello94	hello94	{hello94}
+same	app2u4	app地	{app}[ㄉㄧˋ]
+same	appx84	app辣	{app}[ㄌㄚˋ]
+same	linex84	line辣	{line}[ㄌㄚˋ]
+same	hellox84	hello辣	{hello}[ㄌㄚˋ]
+same	app5k4	app這	{app}[ㄓㄜˋ]
+same	app1o4	app被	{app}[ㄅㄟˋ]
+same	kkk2k7	kkk的	{kkk}[ㄉㄜ˙]
+same	abc2k7	abc的	{abc}[ㄉㄜ˙]
+DIFF	zzzzd9_	zzzz開	{zzzzd9 }
+same	testg_	test師	{test}[ㄕ]
+same	testg4	test試	{test}[ㄕˋ]
+same	lineg4	line試	{line}[ㄕˋ]
+same	linet_	line吃	{line}[ㄔ]
+same	menuj3	menu五	{menu}[ㄨˇ]
+same	teamu_	team一	{team}[ㄧ]
+same	teamu4	team意	{team}[ㄧˋ]
+same	handy4	handy4	{handy4}
+same	hellok4	hello惡	{hello}[ㄜˋ]
+DIFF	hello0_	hello安	{hello0 }
+same	appg4	app試	{app}[ㄕˋ]
+same	appj_	app屋	{app}[ㄨ]
+same	usb3	usb3	{usb3}
+same	wifi6	wifi6	{wifi6}

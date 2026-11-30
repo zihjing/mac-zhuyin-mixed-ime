@@ -1,0 +1,67 @@
+# Round 2: aimed at what round 1 left unclear.
+# Does ASUS know English words? (common words whose tail is a valid syllable)
+cup_
+group_
+soup_
+back_
+feel_
+hotel_
+soul_
+pickup_
+backup_
+hi_
+go_
+in_
+it_
+an_
+on_
+me_
+we_
+my_
+at_
+as_
+# Out-of-order keys, and whether the prefix being a word matters
+pu_
+kkpu_
+appu_
+gp_
+gpt_
+gpt4
+gpt3_
+set_up_
+setup
+# Syllables made of digit keys after English
+284
+zzz284
+app284
+ok284
+line284
+app183
+top104
+app28_
+hello94
+# Digit and letter keys mixed
+app2u4
+appx84
+linex84
+hellox84
+app5k4
+app1o4
+kkk2k7
+abc2k7
+zzzzd9_
+# One-key syllables after English
+testg_
+testg4
+lineg4
+linet_
+menuj3
+teamu_
+teamu4
+handy4
+hellok4
+hello0_
+appg4
+appj_
+usb3
+wifi6

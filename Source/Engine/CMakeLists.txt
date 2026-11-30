@@ -6,6 +6,7 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fPIC")
 
 add_subdirectory(gramambular2)
 add_subdirectory(Mandarin)
+add_subdirectory(MixedInput)
 
 add_library(McBopomofoLMLib
         AssociatedPhrasesV2.h

@@ -1,0 +1,95 @@
+same	su	su	{su}
+same	he	he	{he}
+same	hellosu	hellosu	{hellosu}
+same	up	up	{up}
+same	s	s	{s}
+same	mp	mp	{mp}
+same	su3cl3	你好	[ㄋㄧˇ][ㄏㄠˇ]
+same	ji3g4vm,6g/_	我是學生	[ㄨㄛˇ][ㄕˋ][ㄒㄩㄝˊ][ㄕㄥ]
+same	2k7	的	[ㄉㄜ˙]
+same	u_	一	[ㄧ]
+same	5_	之	[ㄓ]
+same	su3_	你 	[ㄋㄧˇ]{ }
+same	hello_	hello 	{hello }
+same	hello_world_	hello world 	{hello }{world }
+same	this_is_a_test_	this is a test 	{this }{is }{a }{test }
+same	ok_	ok 	{ok }
+same	don't_	don't 	{don't }
+DIFF	e.g._	e.收	{e.g. }
+same	www.google.com_	www.google.com 	{www.google.com }
+same	hello<enter>	hello<NL>	{hello}
+same	su3cl3hello_	你好hello 	[ㄋㄧˇ][ㄏㄠˇ]{hello }
+same	hello_su3	hello 你	{hello }[ㄋㄧˇ]
+same	ji3y94use_line_	我在use line 	[ㄨㄛˇ][ㄗㄞˋ]{use }{line }
+same	hellosu3	hello你	{hello}[ㄋㄧˇ]
+same	line2k7	line的	{line}[ㄉㄜ˙]
+same	intel2k7	intel的	{intel}[ㄉㄜ˙]
+same	pdf2;3	pdf檔	{pdf}[ㄉㄤˇ]
+same	app284	app284	{app284}
+same	appd9_	app開	{app}[ㄎㄞ]
+same	wall_	wall 	{wall }
+DIFF	setup_	set音	{setup }
+DIFF	warmup_	warm音	{warmup }
+same	to_do_	to do 	{to }{do }
+same	a_	a 	{a }
+same	s<enter>	s<NL>	{s}
+same	iphones_	iphones 	{iphones }
+same	handy_	handy 	{handy }
+same	appu_	app一	{app}[ㄧ]
+DIFF	gpt4_	g趁 	{gpt4 }
+same	win7_	win7 	{win7 }
+same	part3_	part3 	{part3 }
+DIFF	windows8_	window那	{windows8 }
+DIFF	top10_	top班	{top10 }
+DIFF	ios18_	ios八	{ios18 }
+same	python3_	python3 	{python3 }
+same	sha256_	sha256 	{sha256 }
+same	2024_	2024 	{2024 }
+same	1_	1 	{1 }
+same	37_	37 	{37 }
+same	up_	音	[ㄧㄣ]
+same	su3up_	你音	[ㄋㄧˇ][ㄧㄣ]
+DIFF	check_up_	check 音	{check }{up }
+same	i_	喔	[ㄛ]
+same	mp3	允	[ㄩㄣˇ]
+same	mp3_	允 	[ㄩㄣˇ]{ }
+same	mp4_	運 	[ㄩㄣˋ]{ }
+DIFF	play_mp3_	play 允 	{play }{mp3 }
+same	no_	no 	{no }
+DIFF	x86_	邋 	{x86 }
+DIFF	suu<bs>3	su3	[ㄋㄧˇ]
+same	vu<enter>	vu<NL>	{vu}
+same	104	辦	[ㄅㄢˋ]
+same	104_	辦 	[ㄅㄢˋ]{ }
+same	catup_	cat音	{cat}[ㄧㄣ]
+same	apps84	apps84	{apps84}
+DIFF	us3	你	{us3}
+DIFF	lc3	好	{lc3}
+same	zzzzsu3	zzzz你	{zzzz}[ㄋㄧˇ]
+same	zzzz_su3	zzzz 你	{zzzz }[ㄋㄧˇ]
+same	repo_	repo 	{repo }
+same	do_	do 	{do }
+same	ai_	摸	[ㄇㄛ]
+same	co_	黑	[ㄏㄟ]
+same	m4	預	[ㄩˋ]
+same	b4	日	[ㄖˋ]
+same	94	愛	[ㄞˋ]
+same	g_	師	[ㄕ]
+same	y_	資	[ㄗ]
+same	dj_	哭	[ㄎㄨ]
+same	hp_	參	[ㄘㄣ]
+same	xl_	撈	[ㄌㄠ]
+same	tea_	tea 	{tea }
+same	teamu3	team以	{team}[ㄧˇ]
+same	hellocl3	hello好	{hello}[ㄏㄠˇ]
+same	goodcl3	good好	{good}[ㄏㄠˇ]
+same	ok2k7	ok的	{ok}[ㄉㄜ˙]
+same	nice2k7	nice的	{nice}[ㄉㄜ˙]
+same	nice_	nice 	{nice }
+same	iPhone_	iPhone 	{iPhone }
+same	OK_	OK 	{OK }
+same	I_	I 	{I }
+same	UP_	UP 	{UP }
+same	iPhonesu3	iPhone你	{iPhone}[ㄋㄧˇ]
+same	hello!su3	hello!你	{hello!}[ㄋㄧˇ]
+same	Hello_	Hello 	{Hello }
