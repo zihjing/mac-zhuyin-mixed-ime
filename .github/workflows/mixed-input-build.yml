@@ -10,6 +10,10 @@ on:
   push:
     branches:
       - mixed-input
+    # A push that only changes documents does not need a new build.
+    paths-ignore:
+      - '**.md'
+      - '**.markdown'
   workflow_dispatch:
 
 permissions:
