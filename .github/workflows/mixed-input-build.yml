@@ -65,6 +65,12 @@ jobs:
             /usr/libexec/PlistBuddy -c 'Print :ComponentInputModeDict:tsVisibleInputModeOrderedArrayKey' "$ime/Contents/Info.plist"
             echo "word list: $(wc -l < "$ime/Contents/Resources/english-words.txt") lines"
             echo "architectures: $(lipo -archs "$ime/Contents/MacOS/AutoIME")"
+            echo "menu bar icons:"
+            for icon in "$ime/Contents/Resources/"*Bopomofo*.tiff; do
+              echo "$(basename "$icon"): $(sips -g pixelWidth -g pixelHeight -g hasAlpha "$icon" | tail -n 3 | tr -s ' \n' ' ')"
+              tiffutil -info "$icon" 2>&1 | grep -c "Image Width" | sed 's/^/  images inside: /' || true
+            done
+            ls "$ime/Contents/Resources/" | grep -E "Assets.car|\.icns" || echo "no compiled app icon found"
             codesign -dv "$ime" 2>&1 | grep -E "Identifier|Signature|TeamIdentifier" || true
             echo "zip: $(stat -f %z AutoIMEInstaller.zip) bytes"
           } 2>&1 | tee package.log
