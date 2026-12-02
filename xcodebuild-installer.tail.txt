@@ -1,0 +1,300 @@
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-AGWDAYSGUCG2XPNEXDOPDSM6.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-AGWDAYSGUCG2XPNEXDOPDSM6.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-637NU6NBROF1KVSR0KV0U8QS3.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-637NU6NBROF1KVSR0KV0U8QS3.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-EVLD2SM52MH5LADPL6JF0X96J.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-EVLD2SM52MH5LADPL6JF0X96J.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-8DSRRB0Q24H7VQ9AKGFZ874X1.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-8DSRRB0Q24H7VQ9AKGFZ874X1.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-XG4O2GI9J6BB8JBDK4LLKS2W.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-XG4O2GI9J6BB8JBDK4LLKS2W.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOKit-D36ZBFCJBJGT9Q7PQCQJC864H.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOKit-D36ZBFCJBJGT9Q7PQCQJC864H.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ColorSync-86VMUQVLBTILDE249MOC28UOD.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ColorSync-86VMUQVLBTILDE249MOC28UOD.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-6J40YBDG9JT9L3U3PVIKCS1XW.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-6J40YBDG9JT9L3U3PVIKCS1XW.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ColorSync-3VEW7ZIS324NSY58BC7XM1J0V.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ColorSync-3VEW7ZIS324NSY58BC7XM1J0V.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-2GF0GKBHJIQ06BAVZBUAHOPND.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-2GF0GKBHJIQ06BAVZBUAHOPND.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-DQBW9TWP9TCA1V8ETJLIV4IML.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-DQBW9TWP9TCA1V8ETJLIV4IML.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-37PEVU8TB5GCDTZOJCU61OF28.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-37PEVU8TB5GCDTZOJCU61OF28.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOKit-CSPX70NKIDMKGQVVUZ331V8FU.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOKit-CSPX70NKIDMKGQVVUZ331V8FU.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/DiskArbitration-4WD0LUVRBXZHIYRDZ1OM3C2S9.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/DiskArbitration-4WD0LUVRBXZHIYRDZ1OM3C2S9.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-685R5AGTCUYC3S4S93GY4BRUM.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-685R5AGTCUYC3S4S93GY4BRUM.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreServices-8LO6PTHEABGKRN7MKWGK0W194.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreServices-8LO6PTHEABGKRN7MKWGK0W194.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-BZ89MLNBLF9NRGXIMWD5KX67B.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-BZ89MLNBLF9NRGXIMWD5KX67B.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/DiskArbitration-2GXE9EPL8TGMPWCX19GPWHCNV.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/DiskArbitration-2GXE9EPL8TGMPWCX19GPWHCNV.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-1X84LPLEGGEWIZC028KBNHDH0.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-1X84LPLEGGEWIZC028KBNHDH0.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreServices-9JRFOWTXPL0ZTBVDAYIKS2T1V.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreServices-9JRFOWTXPL0ZTBVDAYIKS2T1V.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-767P3AYGQAMQ6LEPT9GME21KH.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-767P3AYGQAMQ6LEPT9GME21KH.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-148JX2D4UEN2JONC8OA5BNMXX.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-148JX2D4UEN2JONC8OA5BNMXX.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-7T0542B780OBK7DPPCKMJS75O.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-7T0542B780OBK7DPPCKMJS75O.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-19JNVMY2IGOL9VKLTXC32L48Z.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-19JNVMY2IGOL9VKLTXC32L48Z.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-DUQAM9SE3J3W6VDNM72SZLXWP.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-DUQAM9SE3J3W6VDNM72SZLXWP.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ApplicationServices-CWOQI559TRW6QQHG2T4KVF3OF.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ApplicationServices-CWOQI559TRW6QQHG2T4KVF3OF.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-93YO6899F4EUOXK88QXGCDY4P.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-93YO6899F4EUOXK88QXGCDY4P.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_LocationEssentials-16HKG68U85ELVZEUSGRVQ8UCL.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_LocationEssentials-16HKG68U85ELVZEUSGRVQ8UCL.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-B4UAALN4HT7M93FBNCSQP78LF.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-B4UAALN4HT7M93FBNCSQP78LF.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreLocation-3IPFNWW4976LSI67B660EXV1R.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreLocation-3IPFNWW4976LSI67B660EXV1R.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-32OX1QHWZVHGNALXZ406MV7RX.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-32OX1QHWZVHGNALXZ406MV7RX.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ApplicationServices-6E1DAGRH3O6YSKHL02LZSY5UH.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ApplicationServices-6E1DAGRH3O6YSKHL02LZSY5UH.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CloudKit-481UNGWXNFB2VH8NMZDWT23I7.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CloudKit-481UNGWXNFB2VH8NMZDWT23I7.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-2CWH65CFUPLQ33J10GEKMZ3IX.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-2CWH65CFUPLQ33J10GEKMZ3IX.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-2LME7E3YGPEU2NHTO4QEJSHWZ.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-2LME7E3YGPEU2NHTO4QEJSHWZ.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-GR8KOTGDR8U6MLEJW32I5OA9.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-GR8KOTGDR8U6MLEJW32I5OA9.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreData-6BKDPJ5HVQFQT5V5V4VV8B9GS.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreData-6BKDPJ5HVQFQT5V5V4VV8B9GS.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_LocationEssentials-ERVGW2GPLTDR1CC0SAMV1TD1E.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_LocationEssentials-ERVGW2GPLTDR1CC0SAMV1TD1E.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-4MV9A7VHYTXONJQSA64MP36J0.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-4MV9A7VHYTXONJQSA64MP36J0.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-4UB4ZJ8BDU6EQTX9DW9Q2CRN6.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-4UB4ZJ8BDU6EQTX9DW9Q2CRN6.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreLocation-759AE3APJX00MF0FRMGHC9BBN.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreLocation-759AE3APJX00MF0FRMGHC9BBN.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-9DPJ040RW34T87YCBFHKWSW9B.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-9DPJ040RW34T87YCBFHKWSW9B.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CloudKit-A536OACMXCBZ3RDSDSCPN9RUR.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CloudKit-A536OACMXCBZ3RDSDSCPN9RUR.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-A69HT87CNDZYOK1JRBP22TI2X.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-A69HT87CNDZYOK1JRBP22TI2X.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreData-WBC25UZ7JTY5G52HC4UU7JTK.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreData-WBC25UZ7JTY5G52HC4UU7JTK.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/AppKit-7OSML5O2M39C1TH4NZTNFXN9X.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/AppKit-7OSML5O2M39C1TH4NZTNFXN9X.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-10SLWFWV51TXA86CZ0QFPKL9A.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-10SLWFWV51TXA86CZ0QFPKL9A.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-8Y6TD8W147IPGB3UWGQVSL0A4.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-8Y6TD8W147IPGB3UWGQVSL0A4.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/AppKit-N4SKVREJPUPZUQMDPS2ZH9XC.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/AppKit-N4SKVREJPUPZUQMDPS2ZH9XC.scan
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Cocoa-9W0CAAFHCULNHE7YOI2D8MZS5.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Cocoa-9W0CAAFHCULNHE7YOI2D8MZS5.scan
+
+ProcessPCH /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/8554318690489711308/Installer-Prefix.pch.gch /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/Installer-Prefix.pch normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    
+    Precompile of '/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/Installer-Prefix.pch' required by '/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m'
+    Using response file: /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c-header -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Werror -Wno-missing-field-initializers -Wno-missing-prototypes -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Wno-objc-interface-ivars -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -c /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/Installer-Prefix.pch -MD -MT dependencies -MF /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/8554318690489711308/Installer-Prefix.pch.d -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/8554318690489711308/Installer-Prefix.pch.gch --serialize-diagnostics /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/8554318690489711308/Installer-Prefix.pch.dia
+
+ScanDependencies /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    
+    Using response file: /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.o.scan -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Werror -Wno-missing-field-initializers -Wno-missing-prototypes -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Wno-objc-interface-ivars -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -include /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/8554318690489711308/Installer-Prefix.pch -MMD -MT dependencies -MF /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.d --serialize-diagnostics /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.dia -c /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.o
+
+CompileC /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    
+    Using response file: /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Werror -Wno-missing-field-initializers -Wno-missing-prototypes -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Wno-objc-interface-ivars -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -include /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/8554318690489711308/Installer-Prefix.pch -MMD -MT dependencies -MF /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.d --serialize-diagnostics /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.dia -c /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/BundleTranslocate.o
+
+PrecompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Cocoa-2VMP6B3VOD7V6W5M0EWMS612V.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Cocoa-2VMP6B3VOD7V6W5M0EWMS612V.scan
+
+ProcessPCH /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/17017358020861288929/Installer-Prefix.pch.gch /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/Installer-Prefix.pch normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    
+    Precompile of '/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/Installer-Prefix.pch' required by '/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m'
+    Using response file: /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c-header -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Werror -Wno-missing-field-initializers -Wno-missing-prototypes -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Wno-objc-interface-ivars -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -c /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/Installer-Prefix.pch -MD -MT dependencies -MF /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/17017358020861288929/Installer-Prefix.pch.d -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/17017358020861288929/Installer-Prefix.pch.gch --serialize-diagnostics /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/17017358020861288929/Installer-Prefix.pch.dia
+
+Ld /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/Binary/AutoIMEInstaller normal arm64 (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -Os -L/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Release -L/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release -F/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Release -F/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/PackageFrameworks -F/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release -filelist /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/AutoIMEInstaller.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/../Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/AutoIMEInstaller_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/AutoIMEInstaller_dependency_info.dat -fobjc-arc -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/McBopomofoInstaller.swiftmodule @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/McBopomofoInstaller-linker-args.resp -Wl,-no_warn_duplicate_libraries -Xlinker -no_adhoc_codesign -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/Binary/AutoIMEInstaller -Xlinker -add_ast_path -Xlinker /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/InputSourceHelper.build/Release/InputSourceHelper.build/Objects-normal/arm64/InputSourceHelper.swiftmodule @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/InputSourceHelper.build/Release/InputSourceHelper.build/Objects-normal/arm64/InputSourceHelper-linker-args.resp
+
+ScanDependencies /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    
+    Using response file: /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.o.scan -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Werror -Wno-missing-field-initializers -Wno-missing-prototypes -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Wno-objc-interface-ivars -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -include /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/17017358020861288929/Installer-Prefix.pch -MMD -MT dependencies -MF /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.d --serialize-diagnostics /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.dia -c /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.o
+
+CompileC /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    
+    Using response file: /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Werror -Wno-missing-field-initializers -Wno-missing-prototypes -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Wno-objc-interface-ivars -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -include /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders/SharedPrecompiledHeaders/17017358020861288929/Installer-Prefix.pch -MMD -MT dependencies -MF /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.d --serialize-diagnostics /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.dia -c /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/Installer/BundleTranslocate.m -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/BundleTranslocate.o
+
+Ld /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/Binary/AutoIMEInstaller normal x86_64 (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-macos13.0 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -Os -L/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Release -L/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release -F/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Release -F/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/PackageFrameworks -F/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release -filelist /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/AutoIMEInstaller.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/../Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/AutoIMEInstaller_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/AutoIMEInstaller_dependency_info.dat -fobjc-arc -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/McBopomofoInstaller.swiftmodule @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/McBopomofoInstaller-linker-args.resp -Wl,-no_warn_duplicate_libraries -Xlinker -no_adhoc_codesign -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/Binary/AutoIMEInstaller -Xlinker -add_ast_path -Xlinker /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/InputSourceHelper.build/Release/InputSourceHelper.build/Objects-normal/x86_64/InputSourceHelper.swiftmodule @/Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/InputSourceHelper.build/Release/InputSourceHelper.build/Objects-normal/x86_64/InputSourceHelper-linker-args.resp
+
+CreateUniversalBinary /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/MacOS/AutoIMEInstaller normal arm64\ x86_64 (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/Binary/AutoIMEInstaller /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/Binary/AutoIMEInstaller -output /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/MacOS/AutoIMEInstaller
+
+GenerateDSYMFile /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app.dSYM /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/MacOS/AutoIMEInstaller (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/MacOS/AutoIMEInstaller -o /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app.dSYM
+
+ExtractAppIntentsMetadata (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.Cfng4J/Metal.xctoolchain --module-name McBopomofoInstaller --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk --xcode-version 17C529 --platform-family macOS --deployment-target 13.0 --bundle-identifier io.github.zihjing.AutoIME.Installer --output /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/Resources --target-triple arm64-apple-macos13.0 --target-triple x86_64-apple-macos13.0 --binary-file /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/MacOS/AutoIMEInstaller --dependency-file /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/AutoIMEInstaller_dependency_info.dat --dependency-file /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/AutoIMEInstaller_dependency_info.dat --stringsdata-file /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/AutoIMEInstaller.SwiftFileList --source-file-list /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/AutoIMEInstaller.SwiftFileList --metadata-file-list /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/AutoIMEInstaller.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/AutoIMEInstaller.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/arm64/AutoIMEInstaller.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/Objects-normal/x86_64/AutoIMEInstaller.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-02 07:38:42.571 appintentsmetadataprocessor[12483:38512] Starting appintentsmetadataprocessor export
+2026-12-02 07:38:42.576 appintentsmetadataprocessor[12483:38512] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/MacOS/AutoIMEInstaller --scan-folder /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/Frameworks --scan-folder /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/PlugIns --scan-folder /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/Library/SystemExtensions --scan-folder /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/Extensions --platform macosx --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.Cfng4J/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+CodeSign /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Intermediates.noindex/McBopomofo.build/Release/McBopomofoInstaller.build/AutoIMEInstaller.app.xcent --timestamp\=none --generate-entitlement-der /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app
+
+RegisterExecutionPolicyException /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    builtin-RegisterExecutionPolicyException /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app
+
+Validate /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    builtin-validationUtility /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app -no-validate-extension -infoplist-subpath Contents/Info.plist
+
+Touch /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    /usr/bin/touch -c /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app
+
+RegisterWithLaunchServices /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app (in target 'McBopomofoInstaller' from project 'McBopomofo')
+    cd /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime
+    /System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister -f -R -trusted /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/DerivedData/Build/Products/Release/AutoIMEInstaller.app
+
+** BUILD SUCCEEDED **
+

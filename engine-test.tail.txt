@@ -1,0 +1,122 @@
+-- The C compiler identification is AppleClang 17.0.0.17000604
+-- The CXX compiler identification is AppleClang 17.0.0.17000604
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR GTEST_MAIN_LIBRARY) 
+-- Fetching GoogleTest v1.17.0 from GitHub
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (10.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/build
+[  6%] Building CXX object Engine/Mandarin/CMakeFiles/MandarinLib.dir/Mandarin.cpp.o
+[ 13%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[ 20%] Building CXX object Engine/gramambular2/CMakeFiles/gramambular2_lib.dir/reading_grid.cpp.o
+[ 26%] Linking CXX static library libMandarinLib.a
+[ 33%] Linking CXX static library libgramambular2_lib.a
+[ 40%] Linking CXX static library ../../../lib/libgtest.a
+[ 40%] Built target gramambular2_lib
+[ 40%] Built target gtest
+[ 40%] Built target MandarinLib
+[ 53%] Building CXX object Engine/MixedInput/CMakeFiles/MixedInputLib.dir/MixedInputBuffer.cpp.o
+[ 53%] Building CXX object Engine/MixedInput/CMakeFiles/MixedInputLib.dir/EnglishLexicon.cpp.o
+[ 60%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 66%] Linking CXX static library ../../../lib/libgtest_main.a
+[ 66%] Built target gtest_main
+[ 73%] Linking CXX static library libMixedInputLib.a
+[ 73%] Built target MixedInputLib
+[ 86%] Building CXX object Engine/MixedInput/CMakeFiles/MixedInputTest.dir/EnglishLexiconTest.cpp.o
+[ 86%] Building CXX object Engine/MixedInput/CMakeFiles/MixedInputTest.dir/EnglishTextLanguageModelTest.cpp.o
+[ 93%] Building CXX object Engine/MixedInput/CMakeFiles/MixedInputTest.dir/MixedInputBufferTest.cpp.o
+[100%] Linking CXX executable MixedInputTest
+[100%] Built target MixedInputTest
+Test project /Users/runner/work/mac-zhuyin-mixed-ime/mac-zhuyin-mixed-ime/Source/build/Engine/MixedInput
+      Start  1: EnglishLexiconTest.EmptyLexicon
+ 1/38 Test  #1: EnglishLexiconTest.EmptyLexicon ....................................   Passed    0.01 sec
+      Start  2: EnglishLexiconTest.AddAndLookUp
+ 2/38 Test  #2: EnglishLexiconTest.AddAndLookUp ....................................   Passed    0.01 sec
+      Start  3: EnglishLexiconTest.LowestTierIsKept
+ 3/38 Test  #3: EnglishLexiconTest.LowestTierIsKept ................................   Passed    0.01 sec
+      Start  4: EnglishLexiconTest.LoadFromStream
+ 4/38 Test  #4: EnglishLexiconTest.LoadFromStream ..................................   Passed    0.01 sec
+      Start  5: EnglishLexiconTest.LoadMissingFile
+ 5/38 Test  #5: EnglishLexiconTest.LoadMissingFile .................................   Passed    0.01 sec
+      Start  6: EnglishLexiconTest.LoadShippedLexicon
+ 6/38 Test  #6: EnglishLexiconTest.LoadShippedLexicon ..............................   Passed    0.07 sec
+      Start  7: EnglishTextLanguageModelTest.ReadingsRoundTrip
+ 7/38 Test  #7: EnglishTextLanguageModelTest.ReadingsRoundTrip .....................   Passed    0.01 sec
+      Start  8: EnglishTextLanguageModelTest.RejectsWhatIsNotOurs
+ 8/38 Test  #8: EnglishTextLanguageModelTest.RejectsWhatIsNotOurs ..................   Passed    0.01 sec
+      Start  9: EnglishTextLanguageModelTest.PassesOtherReadingsThrough
+ 9/38 Test  #9: EnglishTextLanguageModelTest.PassesOtherReadingsThrough ............   Passed    0.01 sec
+      Start 10: EnglishTextLanguageModelTest.WorksWithoutAWrappedModel
+10/38 Test #10: EnglishTextLanguageModelTest.WorksWithoutAWrappedModel .............   Passed    0.01 sec
+      Start 11: EnglishTextLanguageModelTest.EnglishAndChineseShareTheGrid
+11/38 Test #11: EnglishTextLanguageModelTest.EnglishAndChineseShareTheGrid .........   Passed    0.01 sec
+      Start 12: EnglishTextLanguageModelTest.EnglishIsEditedCharacterByCharacter
+12/38 Test #12: EnglishTextLanguageModelTest.EnglishIsEditedCharacterByCharacter ...   Passed    0.01 sec
+      Start 13: EnglishTextLanguageModelTest.ALongRunOfEnglishStaysIntact
+13/38 Test #13: EnglishTextLanguageModelTest.ALongRunOfEnglishStaysIntact ..........   Passed    0.02 sec
+      Start 14: MixedInputBufferTest.ChineseSyllables
+14/38 Test #14: MixedInputBufferTest.ChineseSyllables ..............................   Passed    0.01 sec
+      Start 15: MixedInputBufferTest.EnglishWords
+15/38 Test #15: MixedInputBufferTest.EnglishWords ..................................   Passed    0.01 sec
+      Start 16: MixedInputBufferTest.MixedTyping
+16/38 Test #16: MixedInputBufferTest.MixedTyping ...................................   Passed    0.01 sec
+      Start 17: MixedInputBufferTest.SyllableMustBeTypedInCanonicalOrder
+17/38 Test #17: MixedInputBufferTest.SyllableMustBeTypedInCanonicalOrder ...........   Passed    0.01 sec
+      Start 18: MixedInputBufferTest.UnknownSyllableIsNotChinese
+18/38 Test #18: MixedInputBufferTest.UnknownSyllableIsNotChinese ...................   Passed    0.01 sec
+      Start 19: MixedInputBufferTest.LoneConsonantIsNotChinese
+19/38 Test #19: MixedInputBufferTest.LoneConsonantIsNotChinese .....................   Passed    0.01 sec
+      Start 20: MixedInputBufferTest.AmbiguousTokenFollowsPreviousLanguage
+20/38 Test #20: MixedInputBufferTest.AmbiguousTokenFollowsPreviousLanguage .........   Passed    0.01 sec
+      Start 21: MixedInputBufferTest.AlwaysEnglishTier
+21/38 Test #21: MixedInputBufferTest.AlwaysEnglishTier .............................   Passed    0.01 sec
+      Start 22: MixedInputBufferTest.UppercaseIsEnglish
+22/38 Test #22: MixedInputBufferTest.UppercaseIsEnglish ............................   Passed    0.01 sec
+      Start 23: MixedInputBufferTest.SplitsEnglishWordFollowedBySyllable
+23/38 Test #23: MixedInputBufferTest.SplitsEnglishWordFollowedBySyllable ...........   Passed    0.01 sec
+      Start 24: MixedInputBufferTest.SplitCanBeTurnedOff
+24/38 Test #24: MixedInputBufferTest.SplitCanBeTurnedOff ...........................   Passed    0.01 sec
+      Start 25: MixedInputBufferTest.ToneKeySplitsOffUnknownPrefix
+25/38 Test #25: MixedInputBufferTest.ToneKeySplitsOffUnknownPrefix .................   Passed    0.01 sec
+      Start 26: MixedInputBufferTest.SpaceSplitsOffKnownWordsOnly
+26/38 Test #26: MixedInputBufferTest.SpaceSplitsOffKnownWordsOnly ..................   Passed    0.01 sec
+      Start 27: MixedInputBufferTest.FirstToneSplit
+27/38 Test #27: MixedInputBufferTest.FirstToneSplit ................................   Passed    0.01 sec
+      Start 28: MixedInputBufferTest.DigitOnlySyllableIsNotSplitOff
+28/38 Test #28: MixedInputBufferTest.DigitOnlySyllableIsNotSplitOff ................   Passed    0.01 sec
+      Start 29: MixedInputBufferTest.WordFollowedByNumberStaysWhole
+29/38 Test #29: MixedInputBufferTest.WordFollowedByNumberStaysWhole ................   Passed    0.01 sec
+      Start 30: MixedInputBufferTest.NumbersThatAreNotSyllablesAreEnglish
+30/38 Test #30: MixedInputBufferTest.NumbersThatAreNotSyllablesAreEnglish ..........   Passed    0.01 sec
+      Start 31: MixedInputBufferTest.PendingDisplay
+31/38 Test #31: MixedInputBufferTest.PendingDisplay ................................   Passed    0.01 sec
+      Start 32: MixedInputBufferTest.Backspace
+32/38 Test #32: MixedInputBufferTest.Backspace .....................................   Passed    0.01 sec
+      Start 33: MixedInputBufferTest.Finish
+33/38 Test #33: MixedInputBufferTest.Finish ........................................   Passed    0.01 sec
+      Start 34: MixedInputBufferTest.KeysThatAreNotHandled
+34/38 Test #34: MixedInputBufferTest.KeysThatAreNotHandled .........................   Passed    0.01 sec
+      Start 35: MixedInputBufferTest.ClearAndResetContext
+35/38 Test #35: MixedInputBufferTest.ClearAndResetContext ..........................   Passed    0.01 sec
+      Start 36: MixedInputBufferTest.WorksWithoutCallbacks
+36/38 Test #36: MixedInputBufferTest.WorksWithoutCallbacks .........................   Passed    0.01 sec
+      Start 37: MixedInputLayoutTest.SupportsLayout
+37/38 Test #37: MixedInputLayoutTest.SupportsLayout ................................   Passed    0.01 sec
+      Start 38: MixedInputDataTest.TestCases
+38/38 Test #38: MixedInputDataTest.TestCases .......................................   Passed    0.12 sec
+
+100% tests passed out of 38
+
+Total Test time (real) =   0.55 sec

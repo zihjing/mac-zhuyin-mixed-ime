@@ -1,0 +1,300 @@
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickKey]' passed (0.002 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickThenBackspace]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickThenBackspace]' passed (0.002 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickThenBacktick]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickThenBacktick]' passed (0.003 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickThenEsc]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickThenEsc]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickThenPunctuation]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testBacktickThenPunctuation]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testCancelCandidateUsingDelete]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testCancelCandidateUsingDelete]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testCancelCandidateUsingEsc]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testCancelCandidateUsingEsc]' passed (0.002 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testControlPunctuationPeriod]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testControlPunctuationPeriod]' passed (0.002 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testEnterWithReading]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testEnterWithReading]' passed (0.002 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testHalfPunctuationPeriod]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testHalfPunctuationPeriod]' passed (0.003 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testInputNe]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testInputNe]' passed (0.002 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testInputNi]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testInputNi]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testInputNi3]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testInputNi3]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testNoAssociatedPhrases]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testNoAssociatedPhrases]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationComma]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationComma]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationInCandidate1]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationInCandidate1]' passed (0.003 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationInCandidate2]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationInCandidate2]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationPeriod]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationPeriod]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationTable]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testPunctuationTable]' passed (0.001 seconds).
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testUppercaseLetterWhenEmpty]' started.
+Test Case '-[McBopomofoTests.KeyHandlerPlainBopomofoTests testUppercaseLetterWhenEmpty]' passed (0.000 seconds).
+Test Suite 'KeyHandlerPlainBopomofoTests' passed at 2026-12-02 07:35:33.883.
+	 Executed 21 tests, with 0 failures (0 unexpected) in 0.031 (0.059) seconds
+Test Suite 'UTF8HelperTest' started at 2026-12-02 07:35:33.884.
+Test Case '-[UTF8HelperTest testGetCodePoint1]' started.
+Test Case '-[UTF8HelperTest testGetCodePoint1]' passed (0.001 seconds).
+Test Case '-[UTF8HelperTest testGetCodePoint2]' started.
+Test Case '-[UTF8HelperTest testGetCodePoint2]' passed (0.000 seconds).
+Test Case '-[UTF8HelperTest testGetCodePoint3]' started.
+Test Case '-[UTF8HelperTest testGetCodePoint3]' passed (0.000 seconds).
+Test Case '-[UTF8HelperTest testGetCodePoint4]' started.
+Test Case '-[UTF8HelperTest testGetCodePoint4]' passed (0.000 seconds).
+Test Suite 'UTF8HelperTest' passed at 2026-12-02 07:35:33.886.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'McBopomofoTests.xctest' passed at 2026-12-02 07:35:33.894.
+	 Executed 174 tests, with 0 failures (0 unexpected) in 2.571 (3.447) seconds
+Test Suite 'All tests' passed at 2026-12-02 07:35:33.895.
+	 Executed 174 tests, with 0 failures (0 unexpected) in 2.571 (3.448) seconds
+◇ Test run started.
+↳ Testing Library Version: 1501
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Associated Phrases Testing" started.
+◇ Test "Test building an associated phrase from punctuations" started.
+◇ Test "Test building an associated phrase from characters" started.
+◇ Test "Test building associated phrase state honors supported parameter object fields" started.
+◇ Test case passing 2 arguments input → "『", result → "『』" to "Test building an associated phrase from punctuations" started.
+◇ Test case passing 2 arguments input → "《", result → "《》" to "Test building an associated phrase from punctuations" started.
+​​◇ Suite "Preference Tests" started.
+◇ Suite "Dictionary Service Tests" started.
+◇ Suite "Version Update API Tests" started.
+◇ Suite CandidateKeyValidationTests started.
+◇ Suite "Test macros" started.
+◇ Suite "Test the service provider" started.
+✔ Test "Test building an associated phrase from punctuations" with 2 test cases passed after 0.017 seconds.
+✔ Test "Test building associated phrase state honors supported parameter object fields" passed after 0.017 seconds.
+◇ Test case passing 3 arguments keySequence → "u6", reading → "ㄧ", value → "一" to "Test building an associated phrase from characters" started.
+◇ Test "Test keyboard layout setting" started.
+​◇ Test testDictionaryService() started.
+◇ Test "Version Update API Test" started.
+◇ Test "Test spaces between candidate keys" started.
+◇ Test "Test empty candidate keys validation" started.
+◇ Test "Test spaces in candidate keys validation" started.
+◇ Test testSpeak() started.
+◇ Test "Test minimum length candidate keys string" started.
+◇ Test "Test too long candidate keys string" started.
+◇ Test "Test too short candidate keys string" started.
+◇ Test "Test invalid Latin letters in candidate keys" started.
+◇ Test "Test invalid characters in candidate keys" started.
+◇ Test "Test maximum length candidate keys string" started.
+◇ Test testTomorrowShort() started.
+◇ Test testThisYearChineseZodiac() started.
+◇ Test testTodayShort() started.
+◇ Test testYesterdayTomorrowRoc() started.
+◇ Test testThisYearRoc() started.
+◇ Test "Test duplicated candidate keys" started.
+◇ Test testThisYear() started.
+◇ Test testNextYear() started.
+◇ Test testNextYearPlain() started.
+◇ Test testNextYearRoc() started.
+◇ Test testThisYearPlain() started.
+◇ Test testThisYearGanzhi() started.
+◇ Test testTomorrowMedium() started.
+◇ Test testTomorrowMediumChinese() started.
+◇ Test testTomorrowLongJapanese() started.
+◇ Test testThisYearJapanese() started.
+◇ Test testNextYearChineseZodiac() started.
+◇ Test testTodayLongJapanese() started.
+◇ Test testNextYearGanzhi() started.
+◇ Test testTimeNowMedium() started.
+◇ Test testYesterdayMediumChinese() started.
+◇ Test testTodayMediumChinese() started.
+◇ Test testYesterdayMediumRoc() started.
+◇ Test testLastYearGanzhi() started.
+◇ Test testLastYearJapanese() started.
+◇ Test testYesterdayLongJapanese() started.
+◇ Test testTimeNowShort() started.
+◇ Test testLastYearRoc() started.
+◇ Test testNotMacro() started.
+◇ Test testLastYear() started.
+◇ Test testTodayMediumRoc() started.
+◇ Test testNextYearJapanese() started.
+◇ Test testYesterdayShort() started.
+◇ Test testLastYearChineseZodiac() started.
+◇ Test testYesterdayMedium() started.
+◇ Test testLastYearPlain() started.
+◇ Test testTodayMedium() started.
+◇ Test "Test extrct reading" started.
+✔ Test "Test building an associated phrase from characters" with 1 test case passed after 0.021 seconds.
+◇ Test case passing 2 arguments input → "", expected → "" to "Test extrct reading" started.
+​✔ Test "Test keyboard layout setting" passed after 0.058 seconds.
+✔ Test "Test spaces between candidate keys" passed after 0.056 seconds.
+✔ Test "Test empty candidate keys validation" passed after 0.056 seconds.
+✔ Test "Test spaces in candidate keys validation" passed after 0.056 seconds.
+✔ Test testDictionaryService() passed after 0.057 seconds.
+✔ Test "Test minimum length candidate keys string" passed after 0.057 seconds.
+✔ Test "Test too long candidate keys string" passed after 0.057 seconds.
+✔ Suite "Associated Phrases Testing" passed after 0.077 seconds.
+✔ Test "Test too short candidate keys string" passed after 0.057 seconds.
+✔ Test "Test invalid Latin letters in candidate keys" passed after 0.057 seconds.
+✔ Test "Test invalid characters in candidate keys" passed after 0.059 seconds.
+✔ Test "Test maximum length candidate keys string" passed after 0.143 seconds.
+✔ Test testThisYearChineseZodiac() passed after 0.143 seconds.
+✔ Test testTomorrowShort() passed after 0.143 seconds.
+✔ Test testTodayShort() passed after 0.143 seconds.
+✔ Test testThisYearRoc() passed after 0.143 seconds.
+✔ Test testThisYear() passed after 0.143 seconds.
+✔ Test "Test duplicated candidate keys" passed after 0.143 seconds.
+✔ Test testNextYearPlain() passed after 0.143 seconds.
+✔ Test testNextYear() passed after 0.143 seconds.
+✔ Test testThisYearPlain() passed after 0.143 seconds.
+✔ Test testTomorrowMedium() passed after 0.143 seconds.
+✔ Test testThisYearGanzhi() passed after 0.143 seconds.
+✔ Test testYesterdayTomorrowRoc() passed after 0.143 seconds.
+✔ Test testNextYearRoc() passed after 0.143 seconds.
+✔ Test testTomorrowMediumChinese() passed after 0.143 seconds.
+✔ Test testThisYearJapanese() passed after 0.143 seconds.
+✔ Test testTomorrowLongJapanese() passed after 0.143 seconds.
+✔ Test testNextYearChineseZodiac() passed after 0.143 seconds.
+✔ Test testNextYearGanzhi() passed after 0.143 seconds.
+✔ Test testYesterdayMediumChinese() passed after 0.143 seconds.
+✔ Test testTodayLongJapanese() passed after 0.143 seconds.
+✔ Test testTodayMediumChinese() passed after 0.143 seconds.
+✔ Test testYesterdayMediumRoc() passed after 0.143 seconds.
+✔ Test testLastYearJapanese() passed after 0.143 seconds.
+✔ Test testLastYearGanzhi() passed after 0.143 seconds.
+✔ Test testYesterdayLongJapanese() passed after 0.145 seconds.
+✔ Test testTimeNowShort() passed after 0.145 seconds.
+✔ Test testNotMacro() passed after 0.145 seconds.
+✔ Test testLastYearRoc() passed after 0.145 seconds.
+✔ Test testTimeNowMedium() passed after 0.145 seconds.
+✔ Test testLastYear() passed after 0.145 seconds.
+✔ Test testNextYearJapanese() passed after 0.145 seconds.
+✔ Test testTodayMediumRoc() passed after 0.145 seconds.
+✔ Test testYesterdayShort() passed after 0.145 seconds.
+✔ Test testLastYearChineseZodiac() passed after 0.145 seconds.
+✔ Test testLastYearPlain() passed after 0.145 seconds.
+✔ Test testTodayMedium() passed after 0.145 seconds.
+✔ Test testYesterdayMedium() passed after 0.145 seconds.
+◇ Test case passing 2 arguments input → "電腦", expected → "ㄉㄧㄢˋ-ㄋㄠˇ" to "Test extrct reading" started.
+✔ Suite CandidateKeyValidationTests passed after 0.157 seconds.
+✔ Suite "Test macros" passed after 0.157 seconds.
+◇ Test "Test keyboard layout name conversion" started.
+✔ Test testSpeak() passed after 0.158 seconds.
+2026-12-02 07:35:34.084374+0000 AutoIME[6067:20217] [Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: en-US
+✔ Test "Test keyboard layout name conversion" passed after 0.005 seconds.
+✔ Suite "Dictionary Service Tests" passed after 0.164 seconds.
+◇ Test "Test basis keyboard layout preference key" started.
+✔ Test "Test basis keyboard layout preference key" passed after 0.007 seconds.
+◇ Test "Test function keyboard layout setting" started.
+✔ Test "Test function keyboard layout setting" passed after 0.017 seconds.
+◇ Test "Test shift key override for function keyboard layout" started.
+​✔ Test "Version Update API Test" passed after 0.799 seconds.
+◇ Test case passing 2 arguments input → "🔥🔥🔥", expected → "ㄏㄨㄛˇ-ㄏㄨㄛˇ-ㄏㄨㄛˇ" to "Test extrct reading" started.
+✔ Suite "Version Update API Tests" passed after 0.805 seconds.
+✔ Test "Test shift key override for function keyboard layout" passed after 0.622 seconds.
+◇ Test "Test candidate text size constraints and changes" started.
+✔ Test "Test candidate text size constraints and changes" passed after 0.006 seconds.
+◇ Test "Test phrase selection after cursor as candidate" started.
+✔ Test "Test phrase selection after cursor as candidate" passed after 0.006 seconds.
+◇ Test testUseExpandableCandidateWindowDefaultsAndPersistence() started.
+✔ Test testUseExpandableCandidateWindowDefaultsAndPersistence() passed after 0.006 seconds.
+◇ Test "Test horizontal candidate list preference" started.
+✔ Test "Test horizontal candidate list preference" passed after 0.011 seconds.
+◇ Test "Test space key candidate selection" started.
+✔ Test "Test space key candidate selection" passed after 0.012 seconds.
+◇ Test "Test Chinese conversion toggle" started.
+✔ Test "Test Chinese conversion toggle" passed after 0.010 seconds.
+◇ Test "Test half-width punctuation toggle" started.
+✔ Test "Test half-width punctuation toggle" passed after 0.009 seconds.
+◇ Test "Test ESC key clearing input buffer" started.
+✔ Test "Test ESC key clearing input buffer" passed after 0.004 seconds.
+◇ Test "Test candidate text font name setting" started.
+​◇ Test case passing 2 arguments input → "🔥", expected → "ㄏㄨㄛˇ" to "Test extrct reading" started.
+✔ Test "Test candidate text font name setting" passed after 0.084 seconds.
+◇ Test "Test candidate key label font name setting" started.
+✔ Test "Test candidate key label font name setting" passed after 0.004 seconds.
+◇ Test "Test candidate keys configuration" started.
+✔ Test "Test candidate keys configuration" passed after 0.008 seconds.
+◇ Test "Test phrase replacement toggle" started.
+​◇ Test case passing 2 arguments input → " ", expected → "？" to "Test extrct reading" started.
+✔ Test "Test phrase replacement toggle" passed after 0.010 seconds.
+◇ Test "Test Chinese conversion style setting" started.
+✔ Test "Test Chinese conversion style setti2026-12-02 07:35:35.235784+0000 AutoIME[6067:20207] [vppu]         vpPlatformUtil.mm:315   Cannot retrieve theDeviceBoardID string...
+ng" passed after 0.027 seconds.
+2026-12-02 07:35:35.497395+0000 AutoIME[6067:20207] [vppu]         vpPlatformUtil.mm:315   Cannot retrieve theDeviceBoardID string...
+2026-12-02 07:35:35.155981+0000 AutoIME[6067:20503] [crashhandler]         AUCrashHandler.mm:126   invalidated
+✔ Suite "Preference Tests" passed after 1.577 seconds.
+​◇ Test case passing 2 arguments input → "！", expected → "_ctrl_punctuation_!" to "Test extrct reading" started.
+​✔ Test "Test extrct reading" with 6 test cases passed after 1.604 seconds.
+◇ Test "Test add pinyin" started.
+◇ Test case passing 2 arguments input → "小麥輸入法", expected → "小(xiao)麥(mai)輸(shu)入(ru)法(fa)" to "Test add pinyin" started.
+​◇ Test case passing 2 arguments input → "美好的朝陽", expected → "美(mei)好(hao)的(de)朝(zhao)陽(yang)" to "Test add pinyin" started.
+​✔ Test "Test add pinyin" with 2 test cases passed after 0.281 seconds.
+◇ Test "Test add readings" started.
+◇ Test case passing 2 arguments input → "美好的朝陽", expected → "美(ㄇㄟˇ)好(ㄏㄠˇ)的(ㄉㄜ˙)朝(ㄓㄠ)陽(ㄧㄤˊ)" to "Test add readings" started.
+​◇ Test case passing 2 arguments input → "『這樣可以嗎？』我相當好奇的問了他，但是還是不知道他的意思", expected → "『這(ㄓㄜˋ)樣(ㄧㄤˋ)可(ㄎㄜˇ)以(ㄧˇ)嗎(ㄇㄚ)？』我(ㄨㄛˇ)相(ㄒㄧㄤ)當(ㄉㄤ)好(ㄏㄠˋ)奇(ㄑㄧˊ)的(ㄉㄜ˙)問(ㄨㄣˋ)了(ㄌㄜ˙)他(ㄊㄚ)，但(ㄉㄢˋ)是(ㄕˋ)還(ㄏㄞˊ)是(ㄕˋ)不(ㄅㄨˊ)知(ㄓ)道(ㄉㄠˋ)他(ㄊㄚ)的(ㄉㄜ˙)意(ㄧˋ)思(ㄙ)" to "Test add readings" started.
+​✔ Test "Test add readings" with 2 test cases passed after 0.954 seconds.
+◇ Test "Test convert to pinyin" started.
+◇ Test case passing 2 arguments input → "美好的朝陽", expected → "meihaodezhaoyang" to "Test convert to pinyin" started.
+​✔ Test "Test convert to pinyin" with 1 test case passed after 0.086 seconds.
+◇ Test "Test convert to readings" started.
+◇ Test case passing 2 arguments input → "美好的朝陽", expected → "ㄇㄟˇㄏㄠˇㄉㄜ˙ㄓㄠㄧㄤˊ" to "Test convert to readings" started.
+​✔ Test "Test convert to readings" with 1 test case passed after 0.075 seconds.
+◇ Test "Test tokenize" started.
+◇ Test case passing 2 arguments input → "『『』『』『", expected → ["『", "『", "』", "『", "』", "『"] to "Test tokenize" started.
+​◇ Test case passing 2 arguments input → "『這樣可以嗎？』", expected → ["『", "這樣", "可以", "嗎", "？", "』"] to "Test tokenize" started.
+​✔ Test "Test tokenize" with 2 test cases passed after 0.034 seconds.
+◇ Test "Test converting Unicode Taiwanese Braille to Chinese" started.
+◇ Test case passing 2 arguments input → "⠰⠤⠋⠺⠂⠻⠄⠛⠥⠂⠓⠫⠐⠑⠳⠄⠪⠐⠙⠮⠁⠅⠎⠐⠊⠱⠐⠑⠪⠄⠏⠣⠄⠇⠶⠐⠤⠆", expected → "「台灣人最需要的就是消波塊」" to "Test converting Unicode Taiwanese Braille to Chinese" started.
+​✔ Test "Test converting Unicode Taiwanese Braille to Chinese" with 1 test case passed after 0.007 seconds.
+◇ Test "Test coverting Chinese to Unicode Taiwanese Braille, then coverting it back" started.
+◇ Test case passing 2 arguments input → "由「小麥」的作者", expected → "" to "Test coverting Chinese to Unicode Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "This is a test", expected → "" to "Test coverting Chinese to Unicode Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "第1名", expected → "地 1 明" to "Test coverting Chinese to Unicode Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "第A名", expected → "地 A 明" to "Test coverting Chinese to Unicode Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "第AB名", expected → "地 AB 明" to "Test coverting Chinese to Unicode Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "第A1名", expected → "地 A1 明" to "Test coverting Chinese to Unicode Taiwanese Braille, then coverting it back" started.
+​✔ Test "Test coverting Chinese to Unicode Taiwanese Braille, then coverting it back" with 6 test cases passed after 1.664 seconds.
+◇ Test "Test coverting letters to Unicode Taiwanese Braille" started.
+◇ Test case passing 2 arguments input → "This is a test", expected → "⠠⠞⠓⠊⠎ ⠊⠎ ⠁ ⠞⠑⠎⠞" to "Test coverting letters to Unicode Taiwanese Braille" started.
+​◇ Test case passing 2 arguments input → "This is a test 台灣人最需要的就是消波塊", expected → "⠠⠞⠓⠊⠎ ⠊⠎ ⠁ ⠞⠑⠎⠞ ⠋⠺⠂⠻⠄⠛⠥⠂⠓⠫⠐⠑⠳⠄⠪⠐⠙⠮⠁⠅⠎⠐⠊⠱⠐⠑⠪⠄⠏⠣⠄⠇⠶⠐" to "Test coverting letters to Unicode Taiwanese Braille" started.
+​✔ Test "Test coverting letters to Unicode Taiwanese Braille" with 2 test cases passed after 2.642 seconds.
+◇ Test "Test coverting digits to Unicode Taiwanese Braille" started.
+◇ Test case passing 2 arguments input → "24", expected → "⠼⠆⠲" to "Test coverting digits to Unicode Taiwanese Braille" started.
+​✔ Test "Test coverting digits to Unicode Taiwanese Braille" with 1 test case passed after 0.107 seconds.
+◇ Test "Test coverting letters to ASCII Taiwanese Braille" started.
+◇ Test case passing 2 arguments input → "This is a test", expected → ",this is a test" to "Test coverting letters to ASCII Taiwanese Braille" started.
+​✔ Test "Test coverting letters to ASCII Taiwanese Braille" with 1 test case passed after 0.734 seconds.
+◇ Test "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" started.
+◇ Test case passing 2 arguments input → "「」", expected → "" to "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "由「小麥」的作者", expected → "" to "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "This is a test", expected → "" to "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "第1名", expected → "地 1 明" to "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "第A名", expected → "地 A 明" to "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "第AB名", expected → "地 AB 明" to "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" started.
+​◇ Test case passing 2 arguments input → "第A1名", expected → "地 A1 明" to "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" started.
+​✔ Test "Test coverting Chinese to ASCII Taiwanese Braille, then coverting it back" with 7 test cases passed after 1.718 seconds.
+◇ Test "Test coverting digits to ASCII Taiwanese Braille" started.
+◇ Test case passing 2 arguments input → "24", expected → "#24" to "Test coverting digits to ASCII Taiwanese Braille" started.
+​✔ Test "Test coverting digits to ASCII Taiwanese Braille" with 1 test case passed after 0.114 seconds.
+◇ Test "Test add reading service with pasteboard" started.
+✔ Test "Test add reading service with pasteboard" passed after 0.186 seconds.
+◇ Test "Test convert to readings service rejects overlong input" started.
+✔ Test "Test convert to readings service rejects overlong input" passed after 0.003 seconds.
+◇ Test "Test convert Unicode braille to Chinese service with pasteboard" started.
+✔ Test "Test convert Unicode braille to Chinese service with pasteboard" passed after 0.011 seconds.
+◇ Test "Test convert ASCII braille to Chinese service with pasteboard" started.
+✔ Test "Test convert ASCII braille to Chinese service with pasteboard" passed after 0.388 seconds.
+◇ Test "Test convert to annotated text service with pasteboard" started.
+✔ Test "Test convert to annotated text service with pasteboard" passed after 0.133 seconds.
+✔ Suite "Test the service provider" passed after 10.763 seconds.
+✔ Test run with 88 tests in 7 suites passed after 10.780 seconds.
+2026-12-02 07:35:45.228 xcodebuild[2010:7651] [MT] IDETestOperationsObserverDebug: 20.369 elapsed -- Testing started completed.
+2026-12-02 07:35:45.228 xcodebuild[2010:7651] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 07:35:45.228 xcodebuild[2010:7651] [MT] IDETestOperationsObserverDebug: 20.369 sec, +20.369 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/McBopomofo-cztydrzuddegzcdjdwbbpznbmpwf/Logs/Test/Test-McBopomofo-2026.12.02_07-32-22-+0000.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

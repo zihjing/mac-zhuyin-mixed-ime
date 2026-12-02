@@ -1,0 +1,26 @@
+installer: io.github.zihjing.AutoIME.Installer
+DerivedData/Build/Products/Release/AutoIMEInstaller.app/Contents/Resources/AutoIME.app/Contents/Info.plist: OK
+CFBundleIdentifier: io.github.zihjing.inputmethod.AutoIME
+CFBundleName: AutoIME
+CFBundleExecutable: AutoIME
+TISInputSourceID: io.github.zihjing.inputmethod.AutoIME
+InputMethodConnectionName: AutoIME_1_Connection
+CFBundleShortVersionString: 3.1.1
+input modes:
+Array {
+    io.github.zihjing.inputmethod.AutoIME.Bopomofo
+    io.github.zihjing.inputmethod.AutoIME.PlainBopomofo
+}
+word list:    73707 lines
+architectures: x86_64 arm64
+menu bar icons:
+Bopomofo.tiff:  pixelWidth: 16 pixelHeight: 16 hasAlpha: yes 
+  images inside: 2
+PlainBopomofo.tiff:  pixelWidth: 16 pixelHeight: 16 hasAlpha: yes 
+  images inside: 2
+AppIcon.icns
+Assets.car
+Identifier=io.github.zihjing.inputmethod.AutoIME
+Signature=adhoc
+TeamIdentifier=not set
+zip: 6866408 bytes

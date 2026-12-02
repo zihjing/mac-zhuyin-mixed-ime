@@ -1,0 +1,4 @@
+commit: 36d87b89bc41bbdaec0f15668d02ca389299269d
+run: https://github.com/zihjing/mac-zhuyin-mixed-ime/actions/runs/46833321410
+status: success
+finished: 2026-12-02T07:38:51Z
