@@ -2032,6 +2032,16 @@ InputMode InputModePlainBopomofo = @"io.github.zihjing.inputmethod.AutoIME.Plain
         return YES;
     }
 
+    // In the main mode the space bar steps to the next candidate and goes on
+    // from the last one to the first, like Tab. Shift-Space still turns the
+    // page. Plain Bopomofo keeps the traditional behavior: space turns the page.
+    if (charCode == 32 && !input.isShiftHold && _inputMode == InputModeBopomofo) {
+        if (![gCurrentCandidateController navigate:CKCandidateNavigationItemForward]) {
+            errorCallback();
+        }
+        return YES;
+    }
+
     BOOL isPageDown = charCode == 32 || input.isPageDown || input.emacsKey == McBopomofoEmacsKeyNextPage;
     BOOL isPageUp = input.isPageUp;
     switch (Preferences.allowMovingCursorWhenChoosingCandidates) {

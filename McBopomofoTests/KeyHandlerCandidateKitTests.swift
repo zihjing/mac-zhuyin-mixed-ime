@@ -48,7 +48,7 @@ final class KeyHandlerCandidatePreferenceTests: XCTestCase {
         }
     }
 
-    func testExpandableSpaceSelectsHighlightedCandidateOrPagesInEveryLayout() throws {
+    func testExpandableShiftSpaceExpandsThenPages() throws {
         let saved = Preferences.chooseCandidateUsingSpace
         defer { Preferences.chooseCandidateUsingSpace = saved }
 
@@ -57,10 +57,54 @@ final class KeyHandlerCandidatePreferenceTests: XCTestCase {
         fixture.controller.selectedCandidateIndex = 2
 
         Preferences.chooseCandidateUsingSpace = false
-        fixture.send(" ")
+        fixture.send(" ", flags: .shift)
         XCTAssertEqual(fixture.controller.selectedCandidateIndex, 2)
-        fixture.send(" ")
+        fixture.send(" ", flags: .shift)
         XCTAssertGreaterThan(fixture.controller.selectedCandidateIndex, 2)
+    }
+
+    // AutoIME: in the main mode the space bar steps through the candidates one
+    // by one and goes on from the last one to the first.
+    func testSpaceStepsToTheNextCandidateAndWraps() throws {
+        let saved = Preferences.chooseCandidateUsingSpace
+        defer { Preferences.chooseCandidateUsingSpace = saved }
+        for spaceSelects in [false, true] {
+            Preferences.chooseCandidateUsingSpace = spaceSelects
+            for vertical in [false, true] {
+                for expandable in [false, true] {
+                    let fixture = try CandidateKeyFixture(
+                        vertical: vertical, expandable: expandable, count: 10)
+                    defer { fixture.controller.visible = false }
+                    for expected: UInt in [1, 2, 3, 4, 5] {
+                        fixture.send(" ", keyCode: 49)
+                        XCTAssertEqual(
+                            fixture.controller.selectedCandidateIndex, expected,
+                            "vertical=\(vertical), expandable=\(expandable)")
+                    }
+                    fixture.controller.selectedCandidateIndex = 9
+                    fixture.send(" ", keyCode: 49)
+                    XCTAssertEqual(fixture.controller.selectedCandidateIndex, 0)
+                    XCTAssertTrue(fixture.selections.isEmpty)
+                }
+            }
+        }
+    }
+
+    func testSpaceWithASingleCandidateReportsAnError() throws {
+        let fixture = try CandidateKeyFixture(vertical: true, expandable: false, count: 1)
+        defer { fixture.controller.visible = false }
+        fixture.send(" ", keyCode: 49, expectsError: true)
+        XCTAssertEqual(fixture.controller.selectedCandidateIndex, 0)
+        XCTAssertTrue(fixture.selections.isEmpty)
+    }
+
+    func testSpaceStillPagesInPlainBopomofo() throws {
+        let fixture = try CandidateKeyFixture(vertical: true, expandable: false, count: 10)
+        fixture.handler.inputMode = .plainBopomofo
+        defer { fixture.controller.visible = false }
+        fixture.send(" ", keyCode: 49)
+        XCTAssertEqual(fixture.controller.selectedCandidateIndex, 4)
+        XCTAssertTrue(fixture.selections.isEmpty)
     }
 
     func testNonexpandingNavigationPreservesSelectionAndKeyLabels() throws {
@@ -112,7 +156,11 @@ final class KeyHandlerCandidatePreferenceTests: XCTestCase {
                     ]
                     for (step, input) in inputs.enumerated() {
                         let (text, keyCode) = input
-                        fixture.send(text, keyCode: keyCode)
+                        // In the main mode a plain space steps to the next
+                        // candidate, so the page is turned with Shift-Space.
+                        let flags: NSEvent.ModifierFlags =
+                            text == " " && mode == .bopomofo ? .shift : []
+                        fixture.send(text, flags: flags, keyCode: keyCode)
                         XCTAssertEqual(
                             fixture.controller.selectedCandidateIndex, expectedIndices[step],
                             "vertical=\(vertical), key=\(keyCode)")
@@ -172,12 +220,12 @@ final class KeyHandlerCandidatePreferenceTests: XCTestCase {
                 fixture.send("\u{F72C}", keyCode: KeyCode.pageUp.rawValue, expectsError: true)
                 XCTAssertEqual(fixture.controller.selectedCandidateIndex, 0)
                 if count <= 4 {
-                    fixture.send(" ", expectsError: true)
+                    fixture.send(" ", flags: .shift, expectsError: true)
                     XCTAssertEqual(fixture.controller.selectedCandidateIndex, 0)
                 }
                 fixture.controller.selectedCandidateIndex = UInt(count - 1)
                 fixture.send("\u{F72B}", keyCode: KeyCode.end.rawValue, expectsError: true)
-                fixture.send(" ", expectsError: true)
+                fixture.send(" ", flags: .shift, expectsError: true)
                 fixture.send("\u{F72D}", keyCode: KeyCode.pageDown.rawValue, expectsError: true)
                 XCTAssertEqual(fixture.controller.selectedCandidateIndex, UInt(count - 1))
                 XCTAssertTrue(fixture.selections.isEmpty)
